@@ -1,0 +1,1286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>WIKI Hardware</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f3f3f3;
+    color:#111;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:#080b0e;
+    box-shadow:0 3px 15px rgba(0,0,0,.35);
+}
+
+.navbar{
+    max-width:1400px;
+    margin:auto;
+    min-height:86px;
+    padding:0 35px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:13px;
+    text-decoration:none;
+}
+
+.logo-circle{
+    width:58px;
+    height:58px;
+    border:5px solid #ffc400;
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    color:white;
+    font-size:29px;
+    font-weight:900;
+}
+
+.logo-name{
+    color:white;
+    font-size:30px;
+    font-weight:900;
+    line-height:.9;
+}
+
+.logo-name span{
+    display:block;
+    color:#ffc400;
+    font-size:16px;
+    margin-top:6px;
+}
+
+nav{
+    display:flex;
+    align-items:center;
+    gap:40px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:14px;
+    font-weight:800;
+}
+
+nav a:hover{
+    color:#ffc400;
+}
+
+.phone-button{
+    background:#ffc400;
+    color:#111!important;
+    padding:14px 22px;
+    border-radius:6px;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    min-height:490px;
+
+    background:
+    linear-gradient(
+        90deg,
+        rgba(0,0,0,.94),
+        rgba(0,0,0,.72),
+        rgba(0,0,0,.20)
+    ),
+    url("https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=2000&q=90");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+}
+
+.hero-content{
+    width:1400px;
+    max-width:100%;
+    margin:auto;
+    padding:60px 45px;
+}
+
+.hero h1{
+    color:white;
+    font-size:76px;
+    line-height:.86;
+    font-weight:900;
+}
+
+.hero h1 span{
+    display:block;
+    color:#ffc400;
+}
+
+.hero h2{
+    color:white;
+    font-size:25px;
+    margin-top:25px;
+}
+
+.hero-line{
+    width:55px;
+    height:5px;
+    background:#ffc400;
+    margin:18px 0;
+}
+
+.hero p{
+    color:white;
+    max-width:520px;
+    font-size:17px;
+    line-height:1.6;
+}
+
+.hero-button{
+    display:inline-block;
+    margin-top:25px;
+    background:#ffc400;
+    color:#111;
+    text-decoration:none;
+    padding:15px 25px;
+    border-radius:6px;
+    font-weight:900;
+}
+
+/* =========================
+   EQUIPMENT
+========================= */
+
+.equipment-section{
+    max-width:1500px;
+    margin:auto;
+    padding:35px 30px 65px;
+}
+
+.section-heading{
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.section-heading h2{
+    font-size:32px;
+    font-weight:900;
+}
+
+.heading-line{
+    width:55px;
+    height:4px;
+    background:#ffc400;
+    margin:12px auto;
+}
+
+.section-heading p{
+    color:#666;
+    font-size:15px;
+}
+
+.equipment-grid{
+    display:grid;
+    grid-template-columns:repeat(7,1fr);
+    column-gap:18px;
+    row-gap:28px;
+}
+
+.equipment-card{
+    background:white;
+    border-radius:8px;
+    overflow:hidden;
+    box-shadow:0 3px 10px rgba(0,0,0,.16);
+    transition:.25s;
+}
+
+.equipment-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 9px 20px rgba(0,0,0,.22);
+}
+
+.equipment-image{
+    width:100%;
+    height:155px;
+    background:#eee;
+    overflow:hidden;
+}
+
+.equipment-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+    transition:.4s;
+}
+
+.equipment-card:hover .equipment-image img{
+    transform:scale(1.05);
+}
+
+.equipment-info{
+    background:white;
+    min-height:58px;
+    padding:10px 5px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+}
+
+.equipment-info h3{
+    font-size:13px;
+    line-height:1.2;
+}
+
+.price{
+    background:#10161b;
+    color:#ffc400;
+
+    text-align:center;
+
+    padding:11px 3px;
+
+    font-size:15px;
+    font-weight:900;
+}
+
+/* =========================
+   ABOUT
+========================= */
+
+.about{
+    background:#10161b;
+    color:white;
+    padding:65px 30px;
+}
+
+.about-container{
+    max-width:1200px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+
+    gap:55px;
+
+    align-items:center;
+}
+
+.about h2{
+    font-size:38px;
+}
+
+.about p{
+    color:#ddd;
+    line-height:1.8;
+    font-size:15px;
+}
+
+.about-box{
+    background:#1b2329;
+    border-left:5px solid #ffc400;
+    padding:30px;
+    border-radius:6px;
+}
+
+.about-box h3{
+    color:#ffc400;
+    margin-bottom:12px;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-section{
+    max-width:1400px;
+    margin:auto;
+    padding:60px 30px;
+}
+
+.contact-heading{
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.contact-heading h2{
+    font-size:30px;
+}
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:22px;
+}
+
+.contact-card{
+    background:white;
+
+    border:1px solid #ddd;
+    border-radius:8px;
+
+    min-height:155px;
+
+    display:flex;
+    flex-direction:column;
+
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+    padding:20px;
+}
+
+.contact-icon{
+    width:45px;
+    height:45px;
+
+    margin-bottom:10px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:27px;
+}
+
+.contact-card h3{
+    font-size:16px;
+    margin-bottom:7px;
+}
+
+.contact-card p{
+    color:#555;
+    font-size:13px;
+    line-height:1.5;
+}
+
+.contact-card a{
+    text-decoration:none;
+    color:#123b8f;
+    font-weight:bold;
+}
+
+/* =========================
+   WHATSAPP
+========================= */
+
+.whatsapp-logo{
+    width:34px;
+    height:34px;
+    display:block;
+}
+
+/* =========================
+   FACEBOOK
+========================= */
+
+.facebook-icon{
+    background:#1877F2;
+    color:white;
+
+    width:34px;
+    height:34px;
+
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:21px;
+    font-weight:bold;
+
+    margin-bottom:10px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:#0b1014;
+    color:white;
+
+    padding:40px 50px 15px;
+}
+
+.footer-container{
+    max-width:1300px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:1.4fr 1fr 1.4fr;
+
+    gap:50px;
+}
+
+.footer-logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.footer-logo-circle{
+    width:50px;
+    height:50px;
+
+    border:4px solid #ffc400;
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:24px;
+    font-weight:900;
+}
+
+.footer-logo-text{
+    font-size:27px;
+    font-weight:900;
+}
+
+.footer-logo-text span{
+    display:block;
+    color:#ffc400;
+    font-size:14px;
+}
+
+footer h3{
+    color:#ffc400;
+    margin-bottom:12px;
+    font-size:14px;
+}
+
+footer p{
+    color:#ccc;
+    font-size:13px;
+    line-height:1.8;
+}
+
+.footer-links a{
+    display:block;
+    color:#ddd;
+    text-decoration:none;
+    font-size:13px;
+    margin-bottom:7px;
+}
+
+.footer-links a:hover{
+    color:#ffc400;
+}
+
+.copyright{
+    border-top:1px solid #333;
+
+    margin-top:30px;
+    padding-top:15px;
+
+    text-align:center;
+
+    color:#999;
+    font-size:12px;
+}
+
+/* =========================
+   FLOATING WHATSAPP
+========================= */
+
+.whatsapp{
+    position:fixed;
+
+    right:25px;
+    bottom:25px;
+
+    width:60px;
+    height:60px;
+
+    border-radius:50%;
+
+    background:#25D366;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-decoration:none;
+
+    box-shadow:0 4px 15px rgba(0,0,0,.3);
+
+    z-index:999;
+
+    transition:.2s;
+}
+
+.whatsapp:hover{
+    transform:scale(1.08);
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media(max-width:1200px){
+
+    .equipment-grid{
+        grid-template-columns:repeat(4,1fr);
+        column-gap:20px;
+        row-gap:28px;
+    }
+
+    nav{
+        gap:20px;
+    }
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:800px){
+
+    .navbar{
+        padding:15px 20px;
+    }
+
+    nav a:not(.phone-button){
+        display:none;
+    }
+
+    .hero{
+        min-height:560px;
+    }
+
+    .hero h1{
+        font-size:58px;
+    }
+
+    .equipment-grid{
+        grid-template-columns:repeat(2,1fr);
+        column-gap:16px;
+        row-gap:24px;
+    }
+
+    .equipment-image{
+        height:180px;
+    }
+
+    .about-container{
+        grid-template-columns:1fr;
+    }
+
+    .contact-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .footer-container{
+        grid-template-columns:1fr;
+    }
+
+}
+
+/* =========================
+   SMALL PHONE
+========================= */
+
+@media(max-width:500px){
+
+    .logo-name{
+        font-size:21px;
+    }
+
+    .logo-name span{
+        font-size:11px;
+    }
+
+    .logo-circle{
+        width:45px;
+        height:45px;
+        font-size:20px;
+    }
+
+    .phone-button{
+        padding:10px 12px;
+        font-size:12px!important;
+    }
+
+    .hero-content{
+        padding:50px 25px;
+    }
+
+    .hero h1{
+        font-size:52px;
+    }
+
+    .hero h2{
+        font-size:19px;
+    }
+
+    .equipment-grid{
+        grid-template-columns:1fr 1fr;
+        column-gap:12px;
+        row-gap:20px;
+    }
+
+    .equipment-image{
+        height:150px;
+    }
+
+    .contact-grid{
+        grid-template-columns:1fr;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     NAVIGATION
+========================= -->
+
+<header>
+
+<div class="navbar">
+
+<a href="#home" class="logo">
+
+<div class="logo-circle">
+W
+</div>
+
+<div class="logo-name">
+WIKI
+<span>HARDWARE</span>
+</div>
+
+</a>
+
+
+<nav>
+
+<a href="#home">HOME</a>
+
+<a href="#equipment">EQUIPMENT</a>
+
+<a href="#about">ABOUT US</a>
+
+<a href="#contact">CONTACT</a>
+
+<a href="tel:0701079446" class="phone-button">
+☎ 0701079446
+</a>
+
+</nav>
+
+</div>
+
+</header>
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1>
+WIKI
+<span>HARDWARE</span>
+</h1>
+
+<h2>TOOLS & EQUIPMENT FOR RENT</h2>
+
+<div class="hero-line"></div>
+
+<p>
+Quality tools and equipment available for rent
+for construction, renovation, maintenance
+and other projects.
+</p>
+
+<a href="tel:0701079446" class="hero-button">
+☎ &nbsp; CONTACT US NOW
+</a>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     EQUIPMENT
+========================= -->
+
+<section class="equipment-section" id="equipment">
+
+<div class="section-heading">
+
+<h2>OUR EQUIPMENT FOR RENT</h2>
+
+<div class="heading-line"></div>
+
+<p>Quality tools and equipment for your next project</p>
+
+</div>
+
+
+<div class="equipment-grid">
+
+
+<div class="equipment-card">
+<div class="equipment-image">
+<img src="https://csagrolk.com/wp-content/uploads/2026/03/CG260.png" alt="Grass Cutter">
+</div>
+<div class="equipment-info">
+<h3>Grass Cutter</h3>
+</div>
+<div class="price">Rs. 1,000</div>
+</div>
+
+
+<div class="equipment-card">
+<div class="equipment-image">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQttARvV08zdBEaE8dU4EVEpot6-vuTn_UnCRw2TShTXeHzTtteRoDv6So&s=10" alt="Heavy Demolition Hammer">
+</div>
+<div class="equipment-info">
+<h3>Demolition Hammer - Heavy</h3>
+</div>
+<div class="price">Rs. 2,500</div>
+</div>
+
+
+<div class="equipment-card">
+<div class="equipment-image">
+<img src="https://img.drz.lazcdn.com/g/kf/S07e82da952194dee8a7fa36aa34959e4p.jpg_720x720q80.jpg" alt="Demolition Hammer 1900W">
+</div>
+<div class="equipment-info">
+<h3>Demolition Hammer (1900W)</h3>
+</div>
+<div class="price">Rs. 1,800</div>
+</div>
+
+
+<div class="equipment-card">
+<div class="equipment-image">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrTxs5rvYVA0OhJGpyDmAKPynyhtsFWsolZ0w56S2wdw&s=10" alt="Hammer With Drill">
+</div>
+<div class="equipment-info">
+<h3>Hammer With Drill</h3>
+</div>
+<div class="price">Rs. 1,200</div>
+</div>
+
+
+<div class="equipment-card">
+<div class="equipment-image">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1nRzpL1Feer-qxe2JUEBRko4js8si2amxIO-eIsItZ5slR2wovhvglpIq&s=10" alt="Rotary Hammer">
+</div>
+<div class="equipment-info">
+<h3>Rotary Hammer</h3>
+</div>
+<div class="price">Rs. 1,000</div>
+</div>
+
+
+<div class="equipment-card">
+<div class="equipment-image">
+<img src="https://hilka.co.uk/media/catalog/product/cache/bfbc3bbd9deeddc29dc2a84637868c21/P/T/PTID600-main-fd3274.jpg" alt="Rotary Hammer 600W">
+</div>
+<div class="equipment-info">
+<h3>Rotary Hammer (600W)</h3>
+</div>
+<div class="price">Rs. 700</div>
+</div>
+
+
+<div class="equipment-card">
+<div class="equipment-image">
+<img src="https://cdn.hswstatic.com/gif/power-drill-1.jpg" alt="Drill">
+</div>
+<div class="equipment-info">
+<h3>Drill</h3>
+</div>
+<div class="price">Rs. 250</div>
+</div>
+
+
+<div class="equipment-card">
+<div class="equipment-image">
+<img src="https://tpmart.lk/wp-content/uploads/2023/11/MEN-Circular-Saw-1300W.png" alt="Circular Saw">
+</div>
+<div class="equipment-info">
+<h3>Circular Saw</h3>
+</div>
+<div class="price">Rs. 700</div>
+</div>
+
+
+<div class="equipment-card">
+<div class="equipment-image">
+<img src="https://m.media-amazon.com/images/I/51bnDXEanbL._AC_SL1000_.jpg" alt="Jigsaw">
+</div>
+<div class="equipment-info">
+<h3>Jigsaw</h3>
+</div>
+<div class="price">Rs. 500</div>
+</div>
+
+
+<div class="equipment-card">
+<div class="equipment-image">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhmjwe4RGAMFkQOXk1rHxfhHEK9pgdeEfgBn9Sjve7AFYrQkYNSrVQGrs3&s=10" alt="Multi Purpose Mixer 1">
+</div>
+<div class="equipment-info">
+<h3>Multi-Purpose Mixer 1</h3>
+</div>
+<div class="price">Rs. 500</div>
+</div>
+
+
+<div class="equipment-card">
+<div class="equipment-image">
+<img src="https://static-01.daraz.lk/p/5240b9038946e67b0da4a03ab88cac55.jpg" alt="Multi Purpose Mixer 2">
+</div>
+<div class="equipment-info">
+<h3>Multi-Purpose Mixer 2</h3>
+</div>
+<div class="price">Rs. 400</div>
+</div>
+
+
+<div class="equipment-card">
+<div class="equipment-image">
+<img src="https://static-01.daraz.lk/p/e388dbcf58764a67c95f94d715b30cd4.jpg" alt="Vacuum Cleaner">
+</div>
+<div class="equipment-info">
+<h3>Vacuum Cleaner</h3>
+</div>
+<div class="price">Rs. 800</div>
+</div>
+
+
+<div class="equipment-card">
+<div class="equipment-image">
+<img src="https://cdn1.npcdn.net/images/5f12c65d36f736d89499e2f1bf471beb_1700039057.webp?md5id=bd44f20ee6ac130433c642094cecd336&new_width=1000&new_height=1000&w=1715013315&from=jpeg&type=9" alt="Scaffolding Full Set">
+</div>
+<div class="equipment-info">
+<h3>Scaffolding Full Set (5.5 × 4)</h3>
+</div>
+<div class="price">Rs. 200</div>
+</div>
+
+
+<div class="equipment-card">
+<div class="equipment-image">
+<img src="https://millin.co.nz/cdn/shop/files/Remington-RAS254-5-2479ba22-8b05-4901-b004-9233611b52af-_5.png?v=1743633946&width=1214" alt="40L Compressor">
+</div>
+<div class="equipment-info">
+<h3>Compressor (40L)</h3>
+</div>
+<div class="price">Rs. 1,500</div>
+</div>
+
+
+<div class="equipment-card">
+<div class="equipment-image">
+<img src="https://assets.protiler.co.uk/product-images/7520/17921-main27112025085938.png" alt="Tile Cutter">
+</div>
+<div class="equipment-info">
+<h3>Tile Cutter (2ft)</h3>
+</div>
+<div class="price">Rs. 500</div>
+</div>
+
+
+<div class="equipment-card">
+<div class="equipment-image">
+<img src="https://img.drz.lazcdn.com/static/lk/p/c4c88dac3c4f7ab291c61496ff2ee113.jpg_720x720q80.jpg" alt="Angle Grinder 4 inch">
+</div>
+<div class="equipment-info">
+<h3>Angle Grinder 4 inch</h3>
+</div>
+<div class="price">Rs. 350</div>
+</div>
+
+
+<div class="equipment-card">
+<div class="equipment-image">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgvWXiVm_6SC9wsPkf60MH1JrJQqpyc7SsHN4VrS27YJvit336CRug_uI&s=10" alt="Angle Grinder 4.5 inch">
+</div>
+<div class="equipment-info">
+<h3>Angle Grinder 4.5 inch</h3>
+</div>
+<div class="price">Rs. 400</div>
+</div>
+
+
+<div class="equipment-card">
+<div class="equipment-image">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1wLds4xSVw234kyyVU_DSjzwJf2qD2_WSX6llsS4UrO5o2T7mmeyEZ6E&s=10" alt="Welding Plant">
+</div>
+<div class="equipment-info">
+<h3>Welding Plant</h3>
+</div>
+<div class="price">Rs. 500</div>
+</div>
+
+
+<div class="equipment-card">
+<div class="equipment-image">
+<img src="https://img.drz.lazcdn.com/g/kf/S1d9ecd0e60a7441784588a7f7bcf74ce9.jpg_720x720q80.jpg" alt="High Pressure Gun">
+</div>
+<div class="equipment-info">
+<h3>High-Pressure Gun</h3>
+</div>
+<div class="price">Rs. 1,000</div>
+</div>
+
+
+<div class="equipment-card">
+<div class="equipment-image">
+<img src="https://surplus.lk/wp-content/uploads/2021/02/51_47.jpg" alt="10ft Ladder">
+</div>
+<div class="equipment-info">
+<h3>Ladder (10ft)</h3>
+</div>
+<div class="price">Rs. 500</div>
+</div>
+
+
+<div class="equipment-card">
+<div class="equipment-image">
+<img src="https://lk-live-21.slatic.net/kf/Sb341bc4e354d4d3f835bd6ac8dd70145U.jpg" alt="Drywall Sander">
+</div>
+<div class="equipment-info">
+<h3>Drywall Sander</h3>
+</div>
+<div class="price">Rs. 700</div>
+</div>
+
+
+</div>
+</section>
+
+
+<!-- =========================
+     ABOUT
+========================= -->
+
+<section class="about" id="about">
+
+<div class="about-container">
+
+<div>
+
+<h2>ABOUT WIKI HARDWARE</h2>
+
+<div class="hero-line"></div>
+
+<p>
+WIKI Hardware provides quality tools and equipment
+for rent for construction, renovation, maintenance
+and other projects.
+</p>
+
+</div>
+
+
+<div class="about-box">
+
+<h3>TOOLS FOR YOUR PROJECT</h3>
+
+<p>
+From drills and demolition hammers to compressors,
+scaffolding, grinders, tile cutters, pressure washers
+and more.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     CONTACT
+========================= -->
+
+<section class="contact-section" id="contact">
+
+<div class="contact-heading">
+
+<h2>CONTACT WIKI HARDWARE</h2>
+
+<div class="heading-line"></div>
+
+</div>
+
+
+<div class="contact-grid">
+
+
+<!-- CALL -->
+
+<div class="contact-card">
+
+<div class="contact-icon">
+☎️
+</div>
+
+<h3>Call Us</h3>
+
+<p>
+<a href="tel:0701079446">
+0701079446
+</a>
+</p>
+
+</div>
+
+
+<!-- WHATSAPP -->
+
+<div class="contact-card">
+
+<div class="contact-icon">
+
+<img
+class="whatsapp-logo"
+src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+alt="WhatsApp">
+
+</div>
+
+<h3>WhatsApp</h3>
+
+<p>
+
+<a
+href="https://wa.me/94701079446"
+target="_blank"
+rel="noopener noreferrer">
+
+Chat on WhatsApp
+
+</a>
+
+</p>
+
+</div>
+
+
+<!-- FACEBOOK -->
+
+<div class="contact-card">
+
+<a
+href="https://www.facebook.com/"
+target="_blank"
+rel="noopener noreferrer"
+style="text-decoration:none;">
+
+<div class="facebook-icon">
+f
+</div>
+
+</a>
+
+<h3>Facebook</h3>
+
+<p>
+
+<a
+href="https://www.facebook.com/"
+target="_blank"
+rel="noopener noreferrer">
+
+WIKI Hardware
+
+</a>
+
+</p>
+
+</div>
+
+
+<!-- LOCATION -->
+
+<div class="contact-card">
+
+<div class="contact-icon">
+📍
+</div>
+
+<h3>Our Location</h3>
+
+<p>
+No. 847/4/A,<br>
+Dodamgahena Road,<br>
+Gothatuwa New Town
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+<div class="footer-container">
+
+
+<div>
+
+<div class="footer-logo">
+
+<div class="footer-logo-circle">
+W
+</div>
+
+<div class="footer-logo-text">
+WIKI
+<span>HARDWARE</span>
+</div>
+
+</div>
+
+<p style="margin-top:18px;">
+Tools & Equipment for Rent
+</p>
+
+</div>
+
+
+<div>
+
+<h3>QUICK LINKS</h3>
+
+<div class="footer-links">
+
+<a href="#home">Home</a>
+<a href="#equipment">Equipment</a>
+<a href="#about">About Us</a>
+<a href="#contact">Contact</a>
+
+</div>
+
+</div>
+
+
+<div>
+
+<h3>CONTACT INFO</h3>
+
+<p>
+☎ &nbsp; 0701079446
+</p>
+
+<p>
+📍 &nbsp; No. 847/4/A, Dodamgahena Road,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Gothatuwa New Town
+</p>
+
+<p>
+
+<a
+href="https://www.facebook.com/"
+target="_blank"
+rel="noopener noreferrer"
+style="color:#1877F2;text-decoration:none;">
+
+● &nbsp; WIKI Hardware
+
+</a>
+
+</p>
+
+</div>
+
+
+</div>
+
+
+<div class="copyright">
+
+© 2026 WIKI Hardware. All Rights Reserved.
+
+</div>
+
+</footer>
+
+
+<!-- =========================
+     FLOATING WHATSAPP
+========================= -->
+
+<a
+href="https://wa.me/94701079446"
+target="_blank"
+rel="noopener noreferrer"
+class="whatsapp"
+aria-label="WhatsApp">
+
+<img
+class="whatsapp-logo"
+src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+alt="WhatsApp">
+
+</a>
+
+
+</body>
+</html>
