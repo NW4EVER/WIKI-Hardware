@@ -1,3535 +1,631 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="si">
 <head>
 <meta charset="UTF-8">
-
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WIKI HARDWARE | උපකරණ කුලියට</title>
+<meta name="description" content="WIKI HARDWARE - ඉදිකිරීම් සහ විදුලි උපකරණ කුලියට ලබාගන්න. WhatsApp: 0701079446">
 
-<title>WIKI Hardware | Power Tools & Equipment Rental in Sri Lanka</title>
-
-<meta name="description" content="WIKI Hardware provides power tools, construction equipment and equipment rental services in Sri Lanka. Browse available tools, compare rental prices and contact us on WhatsApp for availability.">
-
-<meta name="keywords" content="tool rental Sri Lanka, power tool rental Sri Lanka, construction equipment rental, hardware equipment rental, demolition hammer rental, drill rental, grinder rental, compressor rental, tile cutter rental, ladder rental, WIKI Hardware">
-
-<meta name="author" content="WIKI Hardware">
-
-<meta name="robots" content="index, follow">
-
-<link rel="canonical" href="https://wikihardware.pages.dev/">
-
-<!-- Favicon -->
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%23080b0e' stroke='%23ffc400' stroke-width='6'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial,sans-serif' font-size='34' font-weight='900' fill='white'%3EW%3C/text%3E%3C/svg%3E">
-
-<!-- Google AdSense -->
-<script async
-src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5926727986257169"
-crossorigin="anonymous"></script>
-
-<!-- Local Business structured data -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "WIKI Hardware",
-  "url": "https://wikihardware.pages.dev/",
-  "telephone": "+94701079446",
-  "description": "WIKI Hardware provides power tools, construction equipment and equipment rental services in Sri Lanka.",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "No. 847/4/A, Dodamgahena Road",
-    "addressLocality": "Gothatuwa New Town",
-    "addressCountry": "LK"
-  }
-}
-</script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Noto+Sans+Sinhala:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-
-:root{
-    --yellow:#ffc400;
-    --yellow-dark:#e5aa00;
-    --black:#080b0e;
-    --dark:#10151a;
-    --dark2:#161d23;
-    --text:#20262c;
-    --muted:#66717c;
-    --light:#f5f7f9;
-    --white:#ffffff;
-    --border:#e4e8ec;
-    --shadow:0 12px 35px rgba(0,0,0,.08);
-    --radius:18px;
+:root {
+    --navy: #071b35;
+    --navy-light: #102d50;
+    --blue: #087de0;
+    --electric: #20a5ff;
+    --yellow: #ffc928;
+    --white: #fff;
+    --pale: #f0f7ff;
+    --text: #17283c;
+    --muted: #64748b;
 }
 
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-html{
-    scroll-behavior:smooth;
+body {
+    font-family: 'Noto Sans Sinhala', sans-serif;
+    background: #f1f5fa;
+    color: var(--text);
 }
 
-body{
-    font-family:Arial, Helvetica, sans-serif;
-    color:var(--text);
-    background:#fff;
-    line-height:1.7;
+.topbar {
+    background: var(--navy);
+    color: white;
+    padding: 13px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
 }
 
-a{
-    color:inherit;
-    text-decoration:none;
+.brand {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(25px, 4vw, 38px);
+    font-weight: 900;
+    letter-spacing: -1.5px;
 }
 
-img{
-    max-width:100%;
-    display:block;
+.brand span {
+    color: var(--electric);
 }
 
-/* =========================
-   NAVIGATION
-========================= */
-
-.navbar{
-    position:sticky;
-    top:0;
-    z-index:1000;
-    background:rgba(8,11,14,.97);
-    backdrop-filter:blur(12px);
-    border-bottom:1px solid rgba(255,255,255,.08);
+.brand small {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #d5e8ff;
+    margin-top: 3px;
 }
 
-.nav-inner{
-    max-width:1400px;
-    margin:auto;
-    padding:15px 25px;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    gap:30px;
+.top-contact {
+    color: white;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 13px;
+    background: var(--blue);
+    padding: 11px 17px;
+    border-radius: 7px;
 }
 
-.logo{
-    display:flex;
-    align-items:center;
-    gap:10px;
-    font-weight:900;
-    letter-spacing:1px;
-    font-size:22px;
-    color:white;
-}
-
-.logo-mark{
-    width:38px;
-    height:38px;
-    border:3px solid var(--yellow);
-    border-radius:50%;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    color:white;
-    font-size:21px;
-    font-weight:900;
-}
-
-.logo span{
-    color:var(--yellow);
-}
-
-.nav-links{
-    display:flex;
-    gap:25px;
-    align-items:center;
-}
-
-.nav-links a{
-    color:#fff;
-    font-size:14px;
-    font-weight:700;
-    opacity:.9;
-    transition:.2s;
-}
-
-.nav-links a:hover{
-    color:var(--yellow);
-}
-
-.nav-contact{
-    background:var(--yellow);
-    color:#111 !important;
-    padding:10px 17px;
-    border-radius:8px;
-}
-
-/* =========================
-   HERO
-========================= */
-
-.hero{
-    min-height:620px;
-    position:relative;
-    display:flex;
-    align-items:center;
+.hero {
     background:
-    linear-gradient(90deg,rgba(5,8,10,.94),rgba(5,8,10,.68),rgba(5,8,10,.45)),
-    url("https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=2000&q=90")
-    center/cover;
+        radial-gradient(circle at 85% 20%, #14548b 0, transparent 35%),
+        linear-gradient(120deg, #071b35, #103d6b);
+    color: white;
+    text-align: center;
+    padding: 60px 20px 50px;
 }
 
-.hero-content{
-    width:min(1200px,92%);
-    margin:auto;
-    color:#fff;
-    padding:80px 0;
+.hero h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(30px, 5vw, 52px);
+    font-weight: 900;
+    line-height: 1.25;
+    margin-bottom: 18px;
 }
 
-.hero-label{
-    display:inline-block;
-    background:rgba(255,196,0,.14);
-    color:var(--yellow);
-    border:1px solid rgba(255,196,0,.35);
-    padding:8px 13px;
-    border-radius:30px;
-    font-size:13px;
-    font-weight:800;
-    margin-bottom:20px;
-    text-transform:uppercase;
-    letter-spacing:1px;
+.hero h1 span {
+    color: var(--electric);
 }
 
-.hero h1{
-    font-size:clamp(42px,6vw,78px);
-    line-height:1.02;
-    max-width:850px;
-    margin-bottom:25px;
-    letter-spacing:-2px;
+.hero p {
+    font-size: clamp(15px, 2vw, 19px);
+    color: #e1efff;
+    line-height: 2;
+    margin-bottom: 24px;
 }
 
-.hero h1 span{
-    color:var(--yellow);
+.hero-button {
+    display: inline-block;
+    text-decoration: none;
+    background: var(--yellow);
+    color: var(--navy);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    padding: 14px 26px;
+    border-radius: 7px;
 }
 
-.hero p{
-    max-width:760px;
-    color:#e5e8eb;
-    font-size:19px;
-    line-height:1.8;
-    margin-bottom:30px;
+.container {
+    width: min(1250px, 92%);
+    margin: auto;
 }
 
-.hero-buttons{
-    display:flex;
-    flex-wrap:wrap;
-    gap:13px;
+.section-heading {
+    text-align: center;
+    padding: 42px 10px 25px;
+}
+
+.section-heading h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(23px, 4vw, 32px);
+    color: var(--navy);
+    font-weight: 900;
 }
-
-.btn{
-    display:inline-flex;
-    align-items:center;
-    justify-content:center;
-    padding:14px 22px;
-    border-radius:9px;
-    font-weight:800;
-    border:2px solid transparent;
-    transition:.2s;
-    cursor:pointer;
-}
-
-.btn-primary{
-    background:var(--yellow);
-    color:#111;
-}
-
-.btn-primary:hover{
-    background:#ffd33e;
-    transform:translateY(-2px);
-}
-
-.btn-outline{
-    border-color:#fff;
-    color:#fff;
-}
-
-.btn-outline:hover{
-    background:#fff;
-    color:#111;
-}
-
-/* =========================
-   GENERAL
-========================= */
-
-.container{
-    width:min(1250px,92%);
-    margin:auto;
-}
-
-.section{
-    padding:85px 0;
-}
-
-.section-light{
-    background:var(--light);
-}
-
-.section-title{
-    text-align:center;
-    max-width:850px;
-    margin:0 auto 50px;
-}
-
-.section-title .eyebrow{
-    color:#a07900;
-    font-weight:900;
-    text-transform:uppercase;
-    letter-spacing:1.4px;
-    font-size:12px;
-    margin-bottom:10px;
-}
-
-.section-title h2{
-    font-size:clamp(30px,4vw,48px);
-    line-height:1.15;
-    margin-bottom:16px;
-    color:#11161b;
-}
-
-.section-title p{
-    color:var(--muted);
-    font-size:17px;
-}
-
-/* =========================
-   INTRO
-========================= */
-
-.intro-grid{
-    display:grid;
-    grid-template-columns:1.1fr .9fr;
-    gap:55px;
-    align-items:center;
-}
-
-.intro-text h2{
-    font-size:42px;
-    line-height:1.15;
-    margin-bottom:20px;
-}
-
-.intro-text h2 span{
-    color:#d59f00;
-}
-
-.intro-text p{
-    color:#56616b;
-    margin-bottom:18px;
-}
-
-.info-box{
-    background:#11161b;
-    color:white;
-    padding:35px;
-    border-radius:var(--radius);
-    box-shadow:var(--shadow);
-}
-
-.info-box h3{
-    color:var(--yellow);
-    font-size:24px;
-    margin-bottom:15px;
-}
-
-.info-box p{
-    color:#dce1e5;
-    margin-bottom:15px;
-}
-
-.info-list{
-    list-style:none;
-}
-
-.info-list li{
-    padding:10px 0;
-    border-bottom:1px solid rgba(255,255,255,.1);
-}
-
-.info-list li:last-child{
-    border-bottom:0;
-}
-
-/* =========================
-   BENEFITS
-========================= */
-
-.benefits{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:20px;
-}
-
-.benefit{
-    padding:30px;
-    background:#fff;
-    border:1px solid var(--border);
-    border-radius:var(--radius);
-    box-shadow:0 7px 25px rgba(0,0,0,.04);
-}
-
-.benefit-number{
-    width:45px;
-    height:45px;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    background:var(--yellow);
-    color:#111;
-    border-radius:50%;
-    font-weight:900;
-    margin-bottom:18px;
-}
-
-.benefit h3{
-    margin-bottom:10px;
-    font-size:20px;
-}
-
-.benefit p{
-    color:var(--muted);
-    font-size:15px;
-}
-
-/* =========================
-   EQUIPMENT
-========================= */
-
-.equipment-toolbar{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    gap:20px;
-    margin-bottom:30px;
-    flex-wrap:wrap;
-}
-
-.search-box{
-    flex:1;
-    min-width:250px;
-}
-
-.search-box input{
-    width:100%;
-    padding:15px 18px;
-    border:1px solid #d8dde2;
-    border-radius:10px;
-    font-size:15px;
-    outline:none;
-}
-
-.search-box input:focus{
-    border-color:var(--yellow-dark);
-    box-shadow:0 0 0 3px rgba(255,196,0,.15);
-}
-
-.equipment-count{
-    color:var(--muted);
-    font-weight:700;
-}
-
-.equipment-grid{
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:22px;
-}
-
-.equipment-card{
-    display:flex;
-    flex-direction:column;
-    background:#fff;
-    border:1px solid var(--border);
-    border-radius:15px;
-    overflow:hidden;
-    box-shadow:0 6px 22px rgba(0,0,0,.05);
-    transition:.25s;
-}
-
-.equipment-card:hover{
-    transform:translateY(-5px);
-    box-shadow:0 15px 35px rgba(0,0,0,.12);
-}
-
-.equipment-image{
-    height:230px;
-    background:#f1f3f5;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    overflow:hidden;
-}
-
-.equipment-image img{
-    width:100%;
-    height:100%;
-    object-fit:contain;
-    padding:12px;
-    transition:.25s;
-}
-
-.equipment-card:hover .equipment-image img{
-    transform:scale(1.04);
-}
-
-.equipment-info{
-    flex:1;
-    display:flex;
-    flex-direction:column;
-    padding:20px;
-}
-
-.equipment-info h3{
-    font-size:18px;
-    line-height:1.3;
-    margin-bottom:9px;
-}
-
-.equipment-info p{
-    color:var(--muted);
-    font-size:14px;
-    line-height:1.6;
-    margin-bottom:16px;
-}
-
-.tool-button{
-    margin-top:auto;
-    width:100%;
-    border:0;
-    background:#eef1f3;
-    color:#171c21;
-    padding:11px;
-    border-radius:8px;
-    font-weight:800;
-    cursor:pointer;
-    transition:.2s;
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 2;
+    margin-top: 10px;
 }
 
-.tool-button:hover{
-    background:#dfe4e8;
+.equipment-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    padding-bottom: 45px;
 }
 
-.price{
-    height:52px;
-    min-height:52px;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    padding:0 18px;
-    background:#090d10;
-    color:#fff;
-    font-weight:800;
+.item {
+    background: white;
+    border: 1px solid #dce8f5;
+    border-radius: 13px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    box-shadow: 0 4px 15px rgba(7,27,53,.06);
+    transition: .2s;
 }
 
-.price strong{
-    color:var(--yellow);
-    font-size:18px;
+.item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(7,27,53,.12);
 }
 
-.price small{
-    color:#bfc5ca;
+.image-area {
+    background: #f0f7ff;
+    padding: 12px;
+    height: 175px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
-/* =========================
-   RENTAL GUIDE
-========================= */
-
-.steps{
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:20px;
-}
-
-.step{
-    background:white;
-    border:1px solid var(--border);
-    padding:30px;
-    border-radius:var(--radius);
-    position:relative;
-}
-
-.step-number{
-    font-size:42px;
-    font-weight:900;
-    color:#e8c34e;
-    margin-bottom:10px;
-}
-
-.step h3{
-    margin-bottom:10px;
-}
-
-.step p{
-    color:var(--muted);
-    font-size:15px;
-}
-
-/* =========================
-   GUIDE
-========================= */
-
-.guide-grid{
-    display:grid;
-    grid-template-columns:repeat(2,1fr);
-    gap:25px;
-}
-
-.guide-card{
-    border:1px solid var(--border);
-    border-radius:var(--radius);
-    padding:30px;
-    background:#fff;
-}
-
-.guide-card h3{
-    font-size:22px;
-    margin-bottom:12px;
-}
-
-.guide-card p{
-    color:var(--muted);
-    margin-bottom:14px;
-}
-
-.guide-card ul{
-    padding-left:20px;
-    color:#4f5962;
-}
-
-.guide-card li{
-    margin:7px 0;
-}
-
-/* =========================
-   USE CASES
-========================= */
-
-.use-cases{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:20px;
-}
-
-.use-case{
-    min-height:230px;
-    padding:30px;
-    border-radius:var(--radius);
-    background:#11161b;
-    color:#fff;
-    border-top:4px solid var(--yellow);
-}
-
-.use-case h3{
-    color:var(--yellow);
-    margin-bottom:12px;
-}
-
-.use-case p{
-    color:#d0d6da;
-}
-
-/* =========================
-   FAQ
-========================= */
-
-.faq{
-    max-width:900px;
-    margin:auto;
-}
-
-.faq-item{
-    border-bottom:1px solid var(--border);
-}
-
-.faq-question{
-    width:100%;
-    background:none;
-    border:0;
-    text-align:left;
-    padding:22px 5px;
-    font-size:17px;
-    font-weight:800;
-    cursor:pointer;
-    display:flex;
-    justify-content:space-between;
-    gap:20px;
-}
-
-.faq-question span{
-    color:#a47900;
-}
-
-.faq-answer{
-    display:none;
-    padding:0 5px 22px;
-    color:var(--muted);
-}
-
-.faq-item.active .faq-answer{
-    display:block;
+.item img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
 }
 
-/* =========================
-   ABOUT
-========================= */
-
-.about-grid{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:50px;
-    align-items:start;
-}
-
-.about-text h2{
-    font-size:40px;
-    margin-bottom:20px;
-    line-height:1.15;
-}
-
-.about-text p{
-    color:var(--muted);
-    margin-bottom:17px;
-}
-
-.about-points{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:15px;
-}
-
-.about-point{
-    border:1px solid var(--border);
-    border-radius:12px;
-    padding:20px;
-    background:white;
-}
-
-.about-point strong{
-    display:block;
-    margin-bottom:5px;
-}
-
-.about-point span{
-    color:var(--muted);
-    font-size:14px;
-}
-
-/* =========================
-   CONTACT
-========================= */
-
-.contact-section{
-    background:#0b1014;
-    color:#fff;
-}
-
-.contact-grid{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:45px;
-}
-
-.contact-section h2{
-    font-size:42px;
-    line-height:1.15;
-    margin-bottom:18px;
-}
-
-.contact-section p{
-    color:#cbd1d6;
-    margin-bottom:18px;
+.item-info {
+    padding: 13px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
 }
 
-.contact-card{
-    background:#151c22;
-    border:1px solid rgba(255,255,255,.09);
-    border-radius:var(--radius);
-    padding:30px;
+.item-name {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+    color: var(--navy);
+    line-height: 1.5;
+    min-height: 43px;
+    display: flex;
+    align-items: center;
+}
+
+.price {
+    background: var(--navy);
+    color: white;
+    border: 1px solid var(--electric);
+    text-align: center;
+    padding: 10px 5px;
+    margin-top: auto;
+    border-radius: 7px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    font-weight: 900;
 }
 
-.contact-row{
-    padding:16px 0;
-    border-bottom:1px solid rgba(255,255,255,.08);
+.price-label {
+    display: block;
+    color: #b9dfff;
+    font-family: 'Noto Sans Sinhala', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    margin-bottom: 3px;
 }
 
-.contact-row:last-child{
-    border-bottom:0;
+.benefits {
+    background: white;
+    border-top: 1px solid #e3edf6;
+    border-bottom: 1px solid #e3edf6;
+    padding: 32px 5%;
 }
 
-.contact-row strong{
-    display:block;
-    color:var(--yellow);
-    margin-bottom:3px;
+.benefit-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    text-align: center;
 }
 
-.whatsapp-button{
-    display:inline-flex;
-    margin-top:10px;
-    background:#25D366;
-    color:#fff;
-    padding:14px 20px;
-    border-radius:9px;
-    font-weight:900;
+.benefit {
+    padding: 12px;
 }
 
-/* =========================
-   FOOTER
-========================= */
-
-footer{
-    background:#070a0d;
-    color:#aeb6bd;
-    padding:40px 0 25px;
-}
-
-.footer-grid{
-    display:grid;
-    grid-template-columns:1.4fr 1fr 1fr;
-    gap:40px;
-    padding-bottom:30px;
-}
-
-footer h3{
-    color:#fff;
-    margin-bottom:12px;
-}
-
-footer p{
-    font-size:14px;
-}
-
-.footer-links{
-    display:flex;
-    flex-direction:column;
-    gap:9px;
-}
-
-.footer-links a:hover{
-    color:var(--yellow);
+.benefit-icon {
+    font-size: 29px;
+    margin-bottom: 10px;
 }
 
-.footer-bottom{
-    padding-top:20px;
-    border-top:1px solid rgba(255,255,255,.08);
-    text-align:center;
-    font-size:13px;
+.benefit h3 {
+    font-size: 15px;
+    color: var(--navy);
+    margin-bottom: 7px;
 }
 
-/* =========================
-   WHATSAPP FLOAT
-========================= */
-
-.whatsapp-float{
-    position:fixed;
-    right:22px;
-    bottom:22px;
-    width:58px;
-    height:58px;
-    border-radius:50%;
-    background:#25D366;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    box-shadow:0 8px 25px rgba(0,0,0,.25);
-    z-index:900;
-}
-
-.whatsapp-float img{
-    width:31px;
-    height:31px;
-}
-
-/* =========================
-   MODAL
-========================= */
-
-.modal{
-    position:fixed;
-    inset:0;
-    background:rgba(0,0,0,.7);
-    z-index:3000;
-    display:none;
-    align-items:center;
-    justify-content:center;
-    padding:20px;
-}
-
-.modal.active{
-    display:flex;
+.benefit p {
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.8;
 }
 
-.modal-box{
-    width:min(900px,100%);
-    max-height:90vh;
-    overflow:auto;
-    background:white;
-    border-radius:18px;
-    padding:35px;
-    position:relative;
+.contact-section {
+    background: linear-gradient(120deg, var(--navy), #104b82);
+    color: white;
+    padding: 45px 20px;
+    text-align: center;
 }
 
-.modal-close{
-    position:absolute;
-    top:15px;
-    right:17px;
-    width:38px;
-    height:38px;
-    border:0;
-    border-radius:50%;
-    background:#eef0f2;
-    cursor:pointer;
-    font-size:22px;
+.contact-section h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(25px, 4vw, 35px);
+    margin-bottom: 12px;
 }
 
-.modal-box h2{
-    font-size:30px;
-    margin-bottom:20px;
-    padding-right:40px;
+.contact-section p {
+    font-size: 16px;
+    color: #dceeff;
+    line-height: 2;
+    margin-bottom: 18px;
 }
 
-.modal-box h3{
-    margin:25px 0 8px;
+.phone-number {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(28px, 5vw, 43px);
+    font-weight: 900;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
 }
 
-.modal-box p,
-.modal-box li{
-    color:#59636c;
-    font-size:15px;
+.whatsapp-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: #20c56b;
+    color: white;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 900;
+    padding: 15px 25px;
+    border-radius: 8px;
+    transition: .2s;
 }
 
-.modal-box ul{
-    padding-left:20px;
+.whatsapp-button:hover {
+    background: #16a85a;
+    transform: translateY(-3px);
 }
 
-/* =========================
-   TOOL DETAIL
-========================= */
-
-.detail-image{
-    height:260px;
-    background:#f3f4f5;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    border-radius:12px;
-    overflow:hidden;
-    margin-bottom:25px;
+.whatsapp-button svg {
+    width: 23px;
+    height: 23px;
+    fill: white;
 }
 
-.detail-image img{
-    width:100%;
-    height:100%;
-    object-fit:contain;
+footer {
+    background: #041326;
+    color: #c7d5e5;
+    padding: 25px 15px;
+    text-align: center;
+    font-size: 12px;
+    line-height: 2;
 }
 
-.detail-price{
-    font-size:23px;
-    font-weight:900;
-    color:#a27400;
-    margin:10px 0 20px;
+footer strong {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--electric);
+    font-size: 15px;
 }
-
-/* =========================
-   RESPONSIVE
-========================= */
-
-@media(max-width:1100px){
 
-    .equipment-grid{
-        grid-template-columns:repeat(3,1fr);
+@media (max-width: 950px) {
+    .equipment-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 14px;
     }
 
-    .steps{
-        grid-template-columns:repeat(2,1fr);
+    .image-area {
+        height: 155px;
     }
-
 }
 
-@media(max-width:800px){
-
-    .nav-links{
-        display:none;
+@media (max-width: 600px) {
+    .topbar {
+        padding: 12px 4%;
     }
 
-    .intro-grid,
-    .about-grid,
-    .contact-grid,
-    .guide-grid{
-        grid-template-columns:1fr;
+    .brand {
+        font-size: 24px;
     }
 
-    .benefits,
-    .use-cases{
-        grid-template-columns:1fr;
+    .brand small {
+        font-size: 8px;
+        letter-spacing: 3px;
     }
 
-    .equipment-grid{
-        grid-template-columns:repeat(2,1fr);
+    .top-contact {
+        font-size: 10px;
+        padding: 10px 12px;
     }
 
-    .hero{
-        min-height:560px;
+    .hero {
+        padding: 42px 15px;
     }
 
-    .hero p{
-        font-size:16px;
+    .container {
+        width: 94%;
     }
 
-    .footer-grid{
-        grid-template-columns:1fr;
+    .section-heading {
+        padding: 30px 5px 20px;
     }
 
+    .equipment-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        padding-bottom: 30px;
+    }
+
+    .image-area {
+        height: 125px;
+        padding: 8px;
+    }
+
+    .item-info {
+        padding: 9px;
+    }
+
+    .item-name {
+        font-size: 11px;
+        min-height: 44px;
+    }
+
+    .price {
+        font-size: 15px;
+        padding: 9px 3px;
+    }
+
+    .price-label {
+        font-size: 9px;
+    }
+
+    .benefit-grid {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+
+    .contact-section {
+        padding: 35px 15px;
+    }
+
+    .whatsapp-button {
+        width: 100%;
+        max-width: 310px;
+    }
 }
 
-@media(max-width:520px){
-
-    .nav-inner{
-        padding:12px 15px;
+@media (max-width: 350px) {
+    .equipment-grid {
+        gap: 7px;
     }
 
-    .logo{
-        font-size:18px;
+    .item-name {
+        font-size: 10px;
     }
 
-    .logo-mark{
-        width:34px;
-        height:34px;
-        font-size:18px;
+    .price {
+        font-size: 13px;
     }
-
-    .equipment-grid{
-        grid-template-columns:1fr;
-    }
-
-    .equipment-image{
-        height:250px;
-    }
-
-    .steps{
-        grid-template-columns:1fr;
-    }
-
-    .about-points{
-        grid-template-columns:1fr;
-    }
-
-    .hero h1{
-        font-size:42px;
-    }
-
-    .section{
-        padding:65px 0;
-    }
-
-    .modal-box{
-        padding:25px 20px;
-    }
-
 }
-
 </style>
 </head>
 
 <body>
 
-<!-- =========================
-     NAVIGATION
-========================= -->
+<header class="topbar">
+    <div class="brand">
+        WIKI <span>HARDWARE</span>
+        <small>TOOL & EQUIPMENT RENTAL</small>
+    </div>
 
-<nav class="navbar">
+    <a class="top-contact" href="https://wa.me/94701079446">
+        WhatsApp අමතන්න
+    </a>
+</header>
 
-<div class="nav-inner">
+<section class="hero">
+    <h1>THE RIGHT TOOLS.<br><span>THE RIGHT PRICE.</span></h1>
 
-<a href="#home" class="logo">
-    <div class="logo-mark">W</div>
-    WIKI<span>HARDWARE</span>
-</a>
+    <p>
+        ඔබගේ වැඩකටයුතු සඳහා අවශ්‍ය උපකරණ<br>
+        පහසුවෙන් සහ විශ්වාසයෙන් කුලියට ලබාගන්න.
+    </p>
 
-<div class="nav-links">
-    <a href="#equipment">Equipment</a>
-    <a href="#how-it-works">How It Works</a>
-    <a href="#guides">Guides</a>
-    <a href="#faq">FAQ</a>
-    <a href="#about">About</a>
-    <a href="#contact" class="nav-contact">Contact</a>
-</div>
-
-</div>
-
-</nav>
-
-
-<!-- =========================
-     HERO
-========================= -->
-
-<section class="hero" id="home">
-
-<div class="hero-content">
-
-<div class="hero-label">
-    Equipment Rental & Hardware Tools
-</div>
-
-<h1>
-    The right tools for your
-    <span>next project.</span>
-</h1>
-
-<p>
-    WIKI Hardware provides practical access to power tools,
-    construction equipment and job-site equipment for customers
-    who need reliable tools without purchasing every machine they use.
-    Browse our available equipment, check the listed rental prices
-    and contact us directly to discuss availability.
-</p>
-
-<div class="hero-buttons">
-
-<a href="#equipment" class="btn btn-primary">
-    Browse Equipment
-</a>
-
-<a href="https://wa.me/94701079446" target="_blank" rel="noopener" class="btn btn-outline">
-    Ask About Availability
-</a>
-
-</div>
-
-</div>
-
+    <a href="#equipment" class="hero-button">
+        උපකරණ බලන්න
+    </a>
 </section>
 
+<main class="container" id="equipment">
 
-<!-- =========================
-     INTRO
-========================= -->
+    <div class="section-heading">
+        <h2>අපගේ උපකරණ</h2>
+        <p>
+            ඔබට අවශ්‍ය උපකරණ තෝරාගෙන මිල ගණන් බලන්න.<br>
+            ලබාගැනීමට පෙර WhatsApp මගින් විමසන්න.
+        </p>
+    </div>
 
-<section class="section">
+    <div class="equipment-grid">
 
-<div class="container">
+        <div class="item">
+            <div class="image-area"><img src="https://csagrolk.com/wp-content/uploads/2026/03/CG260.png" alt="Grass Cutter"></div>
+            <div class="item-info"><div class="item-name">Grass Cutter</div><div class="price"><span class="price-label">කුලී මිල</span>Rs. 1,000</div></div>
+        </div>
 
-<div class="intro-grid">
+        <div class="item">
+            <div class="image-area"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQttARvV08zdBEaE8dU4EVEpot6-vuTn_UnCRw2TShTXeHzTtteRoDv6So&s=10" alt="Heavy Demolition Hammer"></div>
+            <div class="item-info"><div class="item-name">Demolition Hammer - Heavy</div><div class="price"><span class="price-label">කුලී මිල</span>Rs. 2,500</div></div>
+        </div>
 
-<div class="intro-text">
+        <div class="item">
+            <div class="image-area"><img src="https://img.drz.lazcdn.com/g/kf/S07e82da952194dee8a7fa36aa34959e4p.jpg_720x720q80.jpg" alt="Demolition Hammer 1900W"></div>
+            <div class="item-info"><div class="item-name">Demolition Hammer (1900W)</div><div class="price"><span class="price-label">කුලී මිල</span>Rs. 1,800</div></div>
+        </div>
 
-<h2>
-    Equipment rental made
-    <span>simple.</span>
-</h2>
+        <div class="item">
+            <div class="image-area"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrTxs5rvYVA0OhJGpyDmAKPynyhtsFWsolZ0w56S2wdw&s=10" alt="Hammer With Drill"></div>
+            <div class="item-info"><div class="item-name">Hammer With Drill</div><div class="price"><span class="price-label">කුලී මිල</span>Rs. 1,200</div></div>
+        </div>
 
-<p>
-    Buying a power tool makes sense when you use it regularly.
-    For occasional renovation, repair, construction and maintenance
-    work, however, renting can be a practical alternative. WIKI Hardware
-    gives customers a way to access a range of commonly used tools
-    without having to purchase and store every piece of equipment.
-</p>
+        <div class="item">
+            <div class="image-area"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1nRzpL1Feer-qxe2JUEBRko4js8si2amxIO-eIsItZ5slR2wovhvglpIq&s=10" alt="Rotary Hammer"></div>
+            <div class="item-info"><div class="item-name">Rotary Hammer</div><div class="price"><span class="price-label">කුලී මිල</span>Rs. 1,000</div></div>
+        </div>
 
-<p>
-    Our equipment range includes cutting tools, drilling and demolition
-    equipment, surface preparation tools, cleaning equipment, compressors,
-    scaffolding, ladders and other job-site essentials.
-</p>
+        <div class="item">
+            <div class="image-area"><img src="https://hilka.co.uk/media/catalog/product/cache/bfbc3bbd9deeddc29dc2a84637868c21/P/T/PTID600-main-fd3274.jpg" alt="Rotary Hammer 600W"></div>
+            <div class="item-info"><div class="item-name">Rotary Hammer (600W)</div><div class="price"><span class="price-label">කුලී මිල</span>Rs. 700</div></div>
+        </div>
 
-<p>
-    The purpose of this website is to make it easier to understand what
-    equipment is available, what each tool is generally suited for and
-    how to contact WIKI Hardware before arranging a rental.
-</p>
+        <div class="item">
+            <div class="image-area"><img src="https://cdn.hswstatic.com/gif/power-drill-1.jpg" alt="Drill"></div>
+            <div class="item-info"><div class="item-name">Drill</div><div class="price"><span class="price-label">කුලී මිල</span>Rs. 250</div></div>
+        </div>
 
-</div>
+        <div class="item">
+            <div class="image-area"><img src="https://tpmart.lk/wp-content/uploads/2023/11/MEN-Circular-Saw-1300W.png" alt="Circular Saw"></div>
+            <div class="item-info"><div class="item-name">Circular Saw</div><div class="price"><span class="price-label">කුලී මිල</span>Rs. 700</div></div>
+        </div>
 
-<div class="info-box">
+        <div class="item">
+            <div class="image-area"><img src="https://m.media-amazon.com/images/I/51bnDXEanbL._AC_SL1000_.jpg" alt="Jigsaw"></div>
+            <div class="item-info"><div class="item-name">Jigsaw</div><div class="price"><span class="price-label">කුලී මිල</span>Rs. 500</div></div>
+        </div>
 
-<h3>What you can find here</h3>
+        <div class="item">
+            <div class="image-area"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhmjwe4RGAMFkQOXk1rHxfhHEK9pgdeEfgBn9Sjve7AFYrQkYNSrVQGrs3&s=10" alt="Multi Purpose Mixer"></div>
+            <div class="item-info"><div class="item-name">Multi-Purpose Mixer 1</div><div class="price"><span class="price-label">කුලී මිල</span>Rs. 500</div></div>
+        </div>
 
-<p>
-    Explore the equipment catalogue and use the individual tool
-    information to decide what may suit your project.
-</p>
+        <div class="item">
+            <div class="image-area"><img src="https://static-01.daraz.lk/p/5240b9038946e67b0da4a03ab88cac55.jpg" alt="Multi Purpose Mixer"></div>
+            <div class="item-info"><div class="item-name">Multi-Purpose Mixer 2</div><div class="price"><span class="price-label">කුලී මිල</span>Rs. 400</div></div>
+        </div>
 
-<ul class="info-list">
+        <div class="item">
+            <div class="image-area"><img src="https://static-01.daraz.lk/p/e388dbcf58764a67c95f94d715b30cd4.jpg" alt="Vacuum Cleaner"></div>
+            <div class="item-info"><div class="item-name">Vacuum Cleaner</div><div class="price"><span class="price-label">කුලී මිල</span>Rs. 800</div></div>
+        </div>
 
-<li>Power tools for drilling and cutting</li>
-<li>Demolition and rotary hammers</li>
-<li>Mixing and surface preparation equipment</li>
-<li>Cleaning and pressure equipment</li>
-<li>Construction and access equipment</li>
-<li>Welding and workshop equipment</li>
-<li>Tool rental information and listed prices</li>
+        <div class="item">
+            <div class="image-area"><img src="https://cdn1.npcdn.net/images/5f12c65d36f736d89499e2f1bf471beb_1700039057.webp?md5id=bd44f20ee6ac130433c642094cecd336&new_width=1000&new_height=1000&w=1715013315&from=jpeg&type=9" alt="Scaffolding"></div>
+            <div class="item-info"><div class="item-name">Scaffolding Full Set (5.5 × 4)</div><div class="price"><span class="price-label">කුලී මිල</span>Rs. 200</div></div>
+        </div>
 
-</ul>
+        <div class="item">
+            <div class="image-area"><img src="https://millin.co.nz/cdn/shop/files/Remington-RAS254-5-2479ba22-8b05-4901-b004-9233611b52af-_5.png?v=1743633946&width=1214" alt="Compressor 40L"></div>
+            <div class="item-info"><div class="item-name">Compressor (40L)</div><div class="price"><span class="price-label">කුලී මිල</span>Rs. 1,500</div></div>
+        </div>
 
-</div>
+        <div class="item">
+            <div class="image-area"><img src="https://assets.protiler.co.uk/product-images/7520/17921-main27112025085938.png" alt="Tile Cutter"></div>
+            <div class="item-info"><div class="item-name">Tile Cutter (2ft)</div><div class="price"><span class="price-label">කුලී මිල</span>Rs. 500</div></div>
+        </div>
 
-</div>
+        <div class="item">
+            <div class="image-area"><img src="https://img.drz.lazcdn.com/static/lk/p/c4c88dac3c4f7ab291c61496ff2ee113.jpg_720x720q80.jpg" alt="Angle Grinder 4 inch"></div>
+            <div class="item-info"><div class="item-name">Angle Grinder 4 inch</div><div class="price"><span class="price-label">කුලී මිල</span>Rs. 350</div></div>
+        </div>
 
-</div>
+        <div class="item">
+            <div class="image-area"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgvWXiVm_6SC9wsPkf60MH1JrJQqpyc7SsHN4VrS27YJvit336CRug_uI&s=10" alt="Angle Grinder 4.5 inch"></div>
+            <div class="item-info"><div class="item-name">Angle Grinder 4.5 inch</div><div class="price"><span class="price-label">කුලී මිල</span>Rs. 400</div></div>
+        </div>
 
+        <div class="item">
+            <div class="image-area"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1wLds4xSVw234kyyVU_DSjzwJf2qD2_WSX6llsS4UrO5o2T7mmeyEZ6E&s=10" alt="Welding Plant"></div>
+            <div class="item-info"><div class="item-name">Welding Plant</div><div class="price"><span class="price-label">කුලී මිල</span>Rs. 500</div></div>
+        </div>
+
+        <div class="item">
+            <div class="image-area"><img src="https://img.drz.lazcdn.com/g/kf/S1d9ecd0e60a7441784588a7f7bcf74ce9.jpg_720x720q80.jpg" alt="High Pressure Gun"></div>
+            <div class="item-info"><div class="item-name">High-Pressure Gun</div><div class="price"><span class="price-label">කුලී මිල</span>Rs. 1,000</div></div>
+        </div>
+
+        <div class="item">
+            <div class="image-area"><img src="https://surplus.lk/wp-content/uploads/2021/02/51_47.jpg" alt="Ladder 10ft"></div>
+            <div class="item-info"><div class="item-name">Ladder (10ft)</div><div class="price"><span class="price-label">කුලී මිල</span>Rs. 500</div></div>
+        </div>
+
+        <div class="item">
+            <div class="image-area"><img src="https://lk-live-21.slatic.net/kf/Sb341bc4e354d4d3f835bd6ac8dd70145U.jpg" alt="Drywall Sander"></div>
+            <div class="item-info"><div class="item-name">Drywall Sander</div><div class="price"><span class="price-label">කුලී මිල</span>Rs. 700</div></div>
+        </div>
+
+    </div>
+</main>
+
+<section class="benefits">
+    <div class="benefit-grid">
+
+        <div class="benefit">
+            <div class="benefit-icon">🛠️</div>
+            <h3>විවිධ උපකරණ</h3>
+            <p>ඔබගේ විවිධ වැඩකටයුතු සඳහා අවශ්‍ය උපකරණ තෝරාගන්න.</p>
+        </div>
+
+        <div class="benefit">
+            <div class="benefit-icon">💰</div>
+            <h3>සාධාරණ මිල ගණන්</h3>
+            <p>අපගේ උපකරණ සඳහා සඳහන් කර ඇති කුලී මිල ගණන් බලන්න.</p>
+        </div>
+
+        <div class="benefit">
+            <div class="benefit-icon">💬</div>
+            <h3>පහසු සම්බන්ධතාව</h3>
+            <p>උපකරණ ලබාගැනීම පිළිබඳ විස්තර WhatsApp මගින් විමසන්න.</p>
+        </div>
+
+    </div>
 </section>
 
+<section class="contact-section">
+    <h2>අදම අප අමතන්න</h2>
 
-<!-- =========================
-     WHY RENT
-========================= -->
+    <p>
+        උපකරණ වෙන්කරවා ගැනීමට හෝ වැඩි විස්තර දැනගැනීමට<br>
+        අප හා සම්බන්ධ වන්න.
+    </p>
 
-<section class="section section-light">
+    <div class="phone-number">0701079446</div>
 
-<div class="container">
+    <a class="whatsapp-button"
+       href="https://wa.me/94701079446?text=Hello%20WIKI%20HARDWARE%2C%20I%20would%20like%20to%20ask%20about%20renting%20equipment."
+       target="_blank"
+       rel="noopener">
 
-<div class="section-title">
-
-<div class="eyebrow">Before you rent</div>
-
-<h2>
-    Why equipment rental can make sense
-</h2>
-
-<p>
-    Not every project requires owning a machine permanently.
-    Renting can be useful when a tool is needed for a specific job,
-    renovation or short-term project.
-</p>
-
-</div>
-
-<div class="benefits">
-
-<div class="benefit">
-
-<div class="benefit-number">01</div>
-
-<h3>Use the right equipment</h3>
-
-<p>
-    Different jobs require different tools. Renting gives you access
-    to equipment suited to particular tasks instead of trying to make
-    one general-purpose tool do everything.
-</p>
-
-</div>
-
-
-<div class="benefit">
-
-<div class="benefit-number">02</div>
-
-<h3>Avoid unnecessary purchases</h3>
-
-<p>
-    If a machine will only be used for one project or occasionally,
-    rental can be an alternative to purchasing equipment that may
-    spend most of its time stored away.
-</p>
-
-</div>
-
-
-<div class="benefit">
-
-<div class="benefit-number">03</div>
-
-<h3>Reduce storage requirements</h3>
-
-<p>
-    Larger tools and construction equipment can take up considerable
-    storage space. Renting can be useful for customers who only need
-    equipment temporarily.
-</p>
-
-</div>
-
-</div>
-
-</div>
-
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M16 2.7A13.2 13.2 0 0 0 4.6 22.6L2.8 29.3l6.8-1.8A13.3 13.3 0 1 0 16 2.7Zm0 24.1a10.8 10.8 0 0 1-5.5-1.5l-.4-.3-4 1.1 1.1-3.9-.3-.4A10.9 10.9 0 1 1 16 26.8Zm6-8.1c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.3-.7.1-.4-.2-1.4-.5-2.7-1.6-1-.9-1.6-2-1.8-2.3-.2-.4 0-.5.1-.7l.5-.5c.1-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.8-.5h-.6c-.2 0-.6.1-.9.4-.3.4-1.1 1.2-1.1 2.8s1.2 3.1 1.3 3.3c.2.3 2.3 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.2 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.6-.1-.1-.3-.2-.7-.4Z"/>
+        </svg>
+        WhatsApp මගින් අමතන්න
+    </a>
 </section>
-
-
-<!-- =========================
-     EQUIPMENT
-========================= -->
-
-<section class="section" id="equipment">
-
-<div class="container">
-
-<div class="section-title">
-
-<div class="eyebrow">Equipment Catalogue</div>
-
-<h2>Browse our rental equipment</h2>
-
-<p>
-    Explore the available equipment below. Each listing includes a
-    short explanation of the type of work the tool is commonly suited
-    for. Rental prices shown are the listed rates and availability
-    should be confirmed before arranging collection.
-</p>
-
-</div>
-
-
-<div class="equipment-toolbar">
-
-<div class="search-box">
-
-<input
-type="search"
-id="equipmentSearch"
-placeholder="Search equipment...">
-
-</div>
-
-<div class="equipment-count" id="equipmentCount">
-21 equipment items
-</div>
-
-</div>
-
-
-<div class="equipment-grid" id="equipmentGrid">
-
-
-<!-- 1 -->
-
-<article class="equipment-card" data-name="Grass Cutter">
-
-<div class="equipment-image">
-
-<img
-src="https://csagrolk.com/wp-content/uploads/2026/03/CG260.png"
-alt="Grass cutter available for rental"
-loading="lazy">
-
-</div>
-
-<div class="equipment-info">
-
-<h3>Grass Cutter</h3>
-
-<p>
-Suitable for maintaining overgrown grass and vegetation around
-residential properties, gardens and outdoor areas.
-</p>
-
-<button class="tool-button"
-onclick="openTool(0)">
-View equipment details
-</button>
-
-</div>
-
-<div class="price">
-
-<strong>Rs. 1,000</strong>
-<small>Rental rate</small>
-
-</div>
-
-</article>
-
-
-<!-- 2 -->
-
-<article class="equipment-card" data-name="Demolition Hammer Heavy">
-
-<div class="equipment-image">
-
-<img
-src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQttARvV08zdBEaE8dU4EVEpot6-vuTn_UnCRw2TShTXeHzTtteRoDv6So&s=10"
-alt="Heavy demolition hammer"
-loading="lazy">
-
-</div>
-
-<div class="equipment-info">
-
-<h3>Demolition Hammer - Heavy</h3>
-
-<p>
-Designed for demanding breaking and demolition work where a
-heavier hammer is required.
-</p>
-
-<button class="tool-button"
-onclick="openTool(1)">
-View equipment details
-</button>
-
-</div>
-
-<div class="price">
-
-<strong>Rs. 2,500</strong>
-<small>Rental rate</small>
-
-</div>
-
-</article>
-
-
-<!-- 3 -->
-
-<article class="equipment-card" data-name="Demolition Hammer 1900W">
-
-<div class="equipment-image">
-
-<img
-src="https://img.drz.lazcdn.com/g/kf/S07e82da952194dee8a7fa36aa34959e4p.jpg_720x720q80.jpg"
-alt="1900W demolition hammer"
-loading="lazy">
-
-</div>
-
-<div class="equipment-info">
-
-<h3>Demolition Hammer (1900W)</h3>
-
-<p>
-A high-power option for breaking hard materials during renovation,
-construction and controlled demolition work.
-</p>
-
-<button class="tool-button"
-onclick="openTool(2)">
-View equipment details
-</button>
-
-</div>
-
-<div class="price">
-
-<strong>Rs. 1,800</strong>
-<small>Rental rate</small>
-
-</div>
-
-</article>
-
-
-<!-- 4 -->
-
-<article class="equipment-card" data-name="Hammer With Drill">
-
-<div class="equipment-image">
-
-<img
-src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrTxs5rvYVA0OhJGpyDmAKPynyhtsFWsolZ0w56S2wdw&s=10"
-alt="Hammer drill"
-loading="lazy">
-
-</div>
-
-<div class="equipment-info">
-
-<h3>Hammer With Drill</h3>
-
-<p>
-Useful for drilling work where a hammering function can help with
-masonry and other harder building materials.
-</p>
-
-<button class="tool-button"
-onclick="openTool(3)">
-View equipment details
-</button>
-
-</div>
-
-<div class="price">
-
-<strong>Rs. 1,200</strong>
-<small>Rental rate</small>
-
-</div>
-
-</article>
-
-
-<!-- 5 -->
-
-<article class="equipment-card" data-name="Rotary Hammer">
-
-<div class="equipment-image">
-
-<img
-src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1nRzpL1Feer-qxe2JUEBRko4js8si2amxIO-eIsItZ5slR2wovhvglpIq&s=10"
-alt="Rotary hammer"
-loading="lazy">
-
-</div>
-
-<div class="equipment-info">
-
-<h3>Rotary Hammer</h3>
-
-<p>
-A versatile drilling and masonry tool for jobs that require more
-impact than an ordinary drill.
-</p>
-
-<button class="tool-button"
-onclick="openTool(4)">
-View equipment details
-</button>
-
-</div>
-
-<div class="price">
-
-<strong>Rs. 1,000</strong>
-<small>Rental rate</small>
-
-</div>
-
-</article>
-
-
-<!-- 6 -->
-
-<article class="equipment-card" data-name="Rotary Hammer 600W">
-
-<div class="equipment-image">
-
-<img
-src="https://hilka.co.uk/media/catalog/product/cache/bfbc3bbd9deeddc29dc2a84637868c21/P/T/PTID600-main-fd3274.jpg"
-alt="600W rotary hammer"
-loading="lazy">
-
-</div>
-
-<div class="equipment-info">
-
-<h3>Rotary Hammer (600W)</h3>
-
-<p>
-A more compact rotary hammer option for drilling and lighter masonry
-applications.
-</p>
-
-<button class="tool-button"
-onclick="openTool(5)">
-View equipment details
-</button>
-
-</div>
-
-<div class="price">
-
-<strong>Rs. 700</strong>
-<small>Rental rate</small>
-
-</div>
-
-</article>
-
-
-<!-- 7 -->
-
-<article class="equipment-card" data-name="Drill">
-
-<div class="equipment-image">
-
-<img
-src="https://cdn.hswstatic.com/gif/power-drill-1.jpg"
-alt="Power drill"
-loading="lazy">
-
-</div>
-
-<div class="equipment-info">
-
-<h3>Drill</h3>
-
-<p>
-A general-purpose drilling tool for everyday workshop, maintenance,
-assembly and home improvement tasks.
-</p>
-
-<button class="tool-button"
-onclick="openTool(6)">
-View equipment details
-</button>
-
-</div>
-
-<div class="price">
-
-<strong>Rs. 250</strong>
-<small>Rental rate</small>
-
-</div>
-
-</article>
-
-
-<!-- 8 -->
-
-<article class="equipment-card" data-name="Circular Saw">
-
-<div class="equipment-image">
-
-<img
-src="https://tpmart.lk/wp-content/uploads/2023/11/MEN-Circular-Saw-1300W.png"
-alt="Circular saw"
-loading="lazy">
-
-</div>
-
-<div class="equipment-info">
-
-<h3>Circular Saw</h3>
-
-<p>
-Designed for straight cutting applications involving suitable wood
-and sheet materials.
-</p>
-
-<button class="tool-button"
-onclick="openTool(7)">
-View equipment details
-</button>
-
-</div>
-
-<div class="price">
-
-<strong>Rs. 700</strong>
-<small>Rental rate</small>
-
-</div>
-
-</article>
-
-
-<!-- 9 -->
-
-<article class="equipment-card" data-name="Jigsaw">
-
-<div class="equipment-image">
-
-<img
-src="https://m.media-amazon.com/images/I/51bnDXEanbL._AC_SL1000_.jpg"
-alt="Jigsaw"
-loading="lazy">
-
-</div>
-
-<div class="equipment-info">
-
-<h3>Jigsaw</h3>
-
-<p>
-Useful for controlled cuts, curves and detailed shaping work in
-appropriate sheet and wood materials.
-</p>
-
-<button class="tool-button"
-onclick="openTool(8)">
-View equipment details
-</button>
-
-</div>
-
-<div class="price">
-
-<strong>Rs. 500</strong>
-<small>Rental rate</small>
-
-</div>
-
-</article>
-
-
-<!-- 10 -->
-
-<article class="equipment-card" data-name="Multi Purpose Mixer 1">
-
-<div class="equipment-image">
-
-<img
-src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhmjwe4RGAMFkQOXk1rHxfhHEK9pgdeEfgBn9Sjve7AFYrQkYNSrVQGrs3&s=10"
-alt="Multi purpose mixer"
-loading="lazy">
-
-</div>
-
-<div class="equipment-info">
-
-<h3>Multi-Purpose Mixer 1</h3>
-
-<p>
-Useful for mixing suitable construction and finishing materials
-where a powered mixing tool is appropriate.
-</p>
-
-<button class="tool-button"
-onclick="openTool(9)">
-View equipment details
-</button>
-
-</div>
-
-<div class="price">
-
-<strong>Rs. 500</strong>
-<small>Rental rate</small>
-
-</div>
-
-</article>
-
-
-<!-- 11 -->
-
-<article class="equipment-card" data-name="Multi Purpose Mixer 2">
-
-<div class="equipment-image">
-
-<img
-src="https://static-01.daraz.lk/p/5240b9038946e67b0da4a03ab88cac55.jpg"
-alt="Multi purpose mixer"
-loading="lazy">
-
-</div>
-
-<div class="equipment-info">
-
-<h3>Multi-Purpose Mixer 2</h3>
-
-<p>
-Another mixer option for suitable preparation and mixing tasks
-around construction and renovation projects.
-</p>
-
-<button class="tool-button"
-onclick="openTool(10)">
-View equipment details
-</button>
-
-</div>
-
-<div class="price">
-
-<strong>Rs. 400</strong>
-<small>Rental rate</small>
-
-</div>
-
-</article>
-
-
-<!-- 12 -->
-
-<article class="equipment-card" data-name="Vacuum Cleaner">
-
-<div class="equipment-image">
-
-<img
-src="https://static-01.daraz.lk/p/e388dbcf58764a67c95f94d715b30cd4.jpg"
-alt="Vacuum cleaner"
-loading="lazy">
-
-</div>
-
-<div class="equipment-info">
-
-<h3>Vacuum Cleaner</h3>
-
-<p>
-Useful for cleaning dust and loose debris during maintenance,
-renovation and general cleaning work.
-</p>
-
-<button class="tool-button"
-onclick="openTool(11)">
-View equipment details
-</button>
-
-</div>
-
-<div class="price">
-
-<strong>Rs. 800</strong>
-<small>Rental rate</small>
-
-</div>
-
-</article>
-
-
-<!-- 13 -->
-
-<article class="equipment-card" data-name="Scaffolding Full Set">
-
-<div class="equipment-image">
-
-<img
-src="https://cdn1.npcdn.net/images/5f12c65d36f736d89499e2f1bf471beb_1700039057.webp?md5id=bd44f20ee6ac130433c642094cecd336&new_width=1000&new_height=1000&w=1715013315&from=jpeg&type=9"
-alt="Scaffolding set"
-loading="lazy">
-
-</div>
-
-<div class="equipment-info">
-
-<h3>Scaffolding Full Set (5.5 × 4)</h3>
-
-<p>
-A scaffolding set intended for suitable construction and maintenance
-work where temporary elevated access is required.
-</p>
-
-<button class="tool-button"
-onclick="openTool(12)">
-View equipment details
-</button>
-
-</div>
-
-<div class="price">
-
-<strong>Rs. 200</strong>
-<small>Rental rate</small>
-
-</div>
-
-</article>
-
-
-<!-- 14 -->
-
-<article class="equipment-card" data-name="Compressor 40L">
-
-<div class="equipment-image">
-
-<img
-src="https://millin.co.nz/cdn/shop/files/Remington-RAS254-5-2479ba22-8b05-4901-b004-9233611b52af-_5.png?v=1743633946&width=1214"
-alt="40 litre compressor"
-loading="lazy">
-
-</div>
-
-<div class="equipment-info">
-
-<h3>Compressor (40L)</h3>
-
-<p>
-A compressed-air machine for suitable workshop, maintenance and
-equipment applications that require an air supply.
-</p>
-
-<button class="tool-button"
-onclick="openTool(13)">
-View equipment details
-</button>
-
-</div>
-
-<div class="price">
-
-<strong>Rs. 1,500</strong>
-<small>Rental rate</small>
-
-</div>
-
-</article>
-
-
-<!-- 15 -->
-
-<article class="equipment-card" data-name="Tile Cutter 2ft">
-
-<div class="equipment-image">
-
-<img
-src="https://assets.protiler.co.uk/product-images/7520/17921-main27112025085938.png"
-alt="Two foot tile cutter"
-loading="lazy">
-
-</div>
-
-<div class="equipment-info">
-
-<h3>Tile Cutter (2ft)</h3>
-
-<p>
-Designed for controlled tile cutting work during flooring,
-wall tiling and renovation projects.
-</p>
-
-<button class="tool-button"
-onclick="openTool(14)">
-View equipment details
-</button>
-
-</div>
-
-<div class="price">
-
-<strong>Rs. 500</strong>
-<small>Rental rate</small>
-
-</div>
-
-</article>
-
-
-<!-- 16 -->
-
-<article class="equipment-card" data-name="Angle Grinder 4 inch">
-
-<div class="equipment-image">
-
-<img
-src="https://img.drz.lazcdn.com/static/lk/p/c4c88dac3c4f7ab291c61496ff2ee113.jpg_720x720q80.jpg"
-alt="4 inch angle grinder"
-loading="lazy">
-
-</div>
-
-<div class="equipment-info">
-
-<h3>Angle Grinder 4 inch</h3>
-
-<p>
-A compact grinder for suitable cutting, grinding and surface
-preparation applications with the correct attachment.
-</p>
-
-<button class="tool-button"
-onclick="openTool(15)">
-View equipment details
-</button>
-
-</div>
-
-<div class="price">
-
-<strong>Rs. 350</strong>
-<small>Rental rate</small>
-
-</div>
-
-</article>
-
-
-<!-- 17 -->
-
-<article class="equipment-card" data-name="Angle Grinder 4.5 inch">
-
-<div class="equipment-image">
-
-<img
-src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgvWXiVm_6SC9wsPkf60MH1JrJQqpyc7SsHN4VrS27YJvit336CRug_uI&s=10"
-alt="4.5 inch angle grinder"
-loading="lazy">
-
-</div>
-
-<div class="equipment-info">
-
-<h3>Angle Grinder 4.5 inch</h3>
-
-<p>
-A versatile grinder size for appropriate metalwork, cutting,
-grinding and surface preparation jobs.
-</p>
-
-<button class="tool-button"
-onclick="openTool(16)">
-View equipment details
-</button>
-
-</div>
-
-<div class="price">
-
-<strong>Rs. 400</strong>
-<small>Rental rate</small>
-
-</div>
-
-</article>
-
-
-<!-- 18 -->
-
-<article class="equipment-card" data-name="Welding Plant">
-
-<div class="equipment-image">
-
-<img
-src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1wLds4xSVw234kyyVU_DSjzwJf2qD2_WSX6llsS4UrO5o2T7mmeyEZ6E&s=10"
-alt="Welding plant"
-loading="lazy">
-
-</div>
-
-<div class="equipment-info">
-
-<h3>Welding Plant</h3>
-
-<p>
-Equipment for suitable welding and metal fabrication work. Users
-should ensure they understand the welding process and required
-protective equipment before operating it.
-</p>
-
-<button class="tool-button"
-onclick="openTool(17)">
-View equipment details
-</button>
-
-</div>
-
-<div class="price">
-
-<strong>Rs. 500</strong>
-<small>Rental rate</small>
-
-</div>
-
-</article>
-
-
-<!-- 19 -->
-
-<article class="equipment-card" data-name="High Pressure Gun">
-
-<div class="equipment-image">
-
-<img
-src="https://img.drz.lazcdn.com/g/kf/S1d9ecd0e60a7441784588a7f7bcf74ce9.jpg_720x720q80.jpg"
-alt="High pressure cleaning gun"
-loading="lazy">
-
-</div>
-
-<div class="equipment-info">
-
-<h3>High-Pressure Gun</h3>
-
-<p>
-Useful for pressure-based cleaning tasks on appropriate outdoor
-surfaces and equipment.
-</p>
-
-<button class="tool-button"
-onclick="openTool(18)">
-View equipment details
-</button>
-
-</div>
-
-<div class="price">
-
-<strong>Rs. 1,000</strong>
-<small>Rental rate</small>
-
-</div>
-
-</article>
-
-
-<!-- 20 -->
-
-<article class="equipment-card" data-name="Ladder 10ft">
-
-<div class="equipment-image">
-
-<img
-src="https://surplus.lk/wp-content/uploads/2021/02/51_47.jpg"
-alt="10 foot ladder"
-loading="lazy">
-
-</div>
-
-<div class="equipment-info">
-
-<h3>Ladder (10ft)</h3>
-
-<p>
-A 10-foot ladder for appropriate access tasks where a suitable
-ladder is required for maintenance and building work.
-</p>
-
-<button class="tool-button"
-onclick="openTool(19)">
-View equipment details
-</button>
-
-</div>
-
-<div class="price">
-
-<strong>Rs. 500</strong>
-<small>Rental rate</small>
-
-</div>
-
-</article>
-
-
-<!-- 21 -->
-
-<article class="equipment-card" data-name="Drywall Sander">
-
-<div class="equipment-image">
-
-<img
-src="https://lk-live-21.slatic.net/kf/Sb341bc4e354d4d3f835bd6ac8dd70145U.jpg"
-alt="Drywall sander"
-loading="lazy">
-
-</div>
-
-<div class="equipment-info">
-
-<h3>Drywall Sander</h3>
-
-<p>
-Designed to help prepare suitable drywall and plaster surfaces
-before finishing, painting or further surface treatment.
-</p>
-
-<button class="tool-button"
-onclick="openTool(20)">
-View equipment details
-</button>
-
-</div>
-
-<div class="price">
-
-<strong>Rs. 700</strong>
-<small>Rental rate</small>
-
-</div>
-
-</article>
-
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- =========================
-     RENTAL PROCESS
-========================= -->
-
-<section class="section section-light" id="how-it-works">
-
-<div class="container">
-
-<div class="section-title">
-
-<div class="eyebrow">Rental Process</div>
-
-<h2>How renting equipment works</h2>
-
-<p>
-    We keep the process straightforward so you can spend more time
-    working on your project and less time searching for equipment.
-</p>
-
-</div>
-
-<div class="steps">
-
-<div class="step">
-
-<div class="step-number">01</div>
-
-<h3>Choose your equipment</h3>
-
-<p>
-    Browse the catalogue and identify the tool or equipment that
-    appears suitable for your project.
-</p>
-
-</div>
-
-
-<div class="step">
-
-<div class="step-number">02</div>
-
-<h3>Contact WIKI Hardware</h3>
-
-<p>
-    Contact us through WhatsApp or the listed contact details to
-    ask about availability and the current rental arrangement.
-</p>
-
-</div>
-
-
-<div class="step">
-
-<div class="step-number">03</div>
-
-<h3>Confirm the details</h3>
-
-<p>
-    Confirm the equipment, rental period, collection arrangements,
-    price and any other requirements before proceeding.
-</p>
-
-</div>
-
-
-<div class="step">
-
-<div class="step-number">04</div>
-
-<h3>Use and return</h3>
-
-<p>
-    Use the equipment responsibly and according to appropriate
-    operating guidance, then return it according to the agreed
-    rental arrangement.
-</p>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- =========================
-     EQUIPMENT GUIDES
-========================= -->
-
-<section class="section" id="guides">
-
-<div class="container">
-
-<div class="section-title">
-
-<div class="eyebrow">Useful Information</div>
-
-<h2>Choosing the right equipment</h2>
-
-<p>
-    The correct tool depends on the material, task, working environment
-    and amount of work involved. These general guides can help you
-    narrow down your options before contacting us.
-</p>
-
-</div>
-
-
-<div class="guide-grid">
-
-<div class="guide-card">
-
-<h3>Need to drill into masonry?</h3>
-
-<p>
-    A standard drill may be suitable for some general drilling tasks,
-    while masonry work can require a tool with an impact or hammering
-    function.
-</p>
-
-<ul>
-<li>General drilling → Drill</li>
-<li>Masonry drilling → Hammer drill</li>
-<li>Heavier masonry work → Rotary hammer</li>
-<li>Breaking material → Demolition hammer</li>
-</ul>
-
-</div>
-
-
-<div class="guide-card">
-
-<h3>Need to cut material?</h3>
-
-<p>
-    Different cutting tools are designed for different materials and
-    cutting patterns. Selecting the appropriate machine and attachment
-    is important.
-</p>
-
-<ul>
-<li>Straight wood cuts → Circular saw</li>
-<li>Curved or detailed cuts → Jigsaw</li>
-<li>Tile work → Tile cutter</li>
-<li>Suitable grinding/cutting jobs → Angle grinder</li>
-</ul>
-
-</div>
-
-
-<div class="guide-card">
-
-<h3>Working on walls or surfaces?</h3>
-
-<p>
-    Surface preparation can involve several stages depending on the
-    material and final finish required.
-</p>
-
-<ul>
-<li>Drywall preparation → Drywall sander</li>
-<li>Dust cleanup → Vacuum cleaner</li>
-<li>Material mixing → Multi-purpose mixer</li>
-<li>Heavy surface removal → Suitable demolition equipment</li>
-</ul>
-
-</div>
-
-
-<div class="guide-card">
-
-<h3>Planning outdoor or construction work?</h3>
-
-<p>
-    Larger projects may require access equipment, air equipment,
-    cleaning tools or other supporting machines in addition to the
-    primary tool.
-</p>
-
-<ul>
-<li>Temporary access → Ladder or scaffolding</li>
-<li>Compressed air → Compressor</li>
-<li>Outdoor cleaning → High-pressure gun</li>
-<li>Metalwork → Welding plant</li>
-</ul>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- =========================
-     PROJECT USE CASES
-========================= -->
-
-<section class="section section-light">
-
-<div class="container">
-
-<div class="section-title">
-
-<div class="eyebrow">Project Applications</div>
-
-<h2>Equipment for different types of work</h2>
-
-<p>
-    Our catalogue is intended for a variety of practical projects.
-    The right equipment depends on the exact task, material and
-    working conditions.
-</p>
-
-</div>
-
-
-<div class="use-cases">
-
-<div class="use-case">
-
-<h3>Home Renovation</h3>
-
-<p>
-    Renovation work can involve drilling, cutting, surface preparation,
-    tile work, cleaning and other tasks. Renting individual tools can
-    help when equipment is needed only during a particular stage of
-    a renovation.
-</p>
-
-</div>
-
-
-<div class="use-case">
-
-<h3>Construction Work</h3>
-
-<p>
-    Construction projects may require equipment for drilling,
-    demolition, material preparation, access and general site work.
-    Availability should be confirmed before starting a project.
-</p>
-
-</div>
-
-
-<div class="use-case">
-
-<h3>Maintenance & Repairs</h3>
-
-<p>
-    Maintenance tasks can range from simple drilling and cutting to
-    cleaning and surface preparation. Choosing a tool designed for
-    the particular task can make the work more manageable.
-</p>
-
-</div>
-
-
-<div class="use-case">
-
-<h3>Tiling Projects</h3>
-
-<p>
-    Tile installation often requires accurate cutting and careful
-    preparation. A suitable tile cutter can be useful when preparing
-    tiles for floors, walls and renovation work.
-</p>
-
-</div>
-
-
-<div class="use-case">
-
-<h3>Metalwork</h3>
-
-<p>
-    Suitable grinding and welding equipment can support certain
-    metal fabrication and repair tasks when operated by someone
-    familiar with the equipment.
-</p>
-
-</div>
-
-
-<div class="use-case">
-
-<h3>Cleaning Projects</h3>
-
-<p>
-    Renovation and outdoor maintenance can create dust and debris.
-    Cleaning equipment such as vacuum cleaners and pressure equipment
-    can help with appropriate cleanup tasks.
-</p>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- =========================
-     SAFETY / RESPONSIBLE USE
-========================= -->
-
-<section class="section">
-
-<div class="container">
-
-<div class="section-title">
-
-<div class="eyebrow">Responsible Equipment Use</div>
-
-<h2>Use the right equipment responsibly</h2>
-
-<p>
-    Power tools and construction equipment should be used only for
-    appropriate applications and by people who understand how to
-    operate them safely.
-</p>
-
-</div>
-
-
-<div class="guide-grid">
-
-<div class="guide-card">
-
-<h3>Before using a tool</h3>
-
-<ul>
-<li>Check the equipment before starting work.</li>
-<li>Use the correct accessory or attachment for the task.</li>
-<li>Read the relevant operating instructions.</li>
-<li>Keep the working area suitable for the task.</li>
-<li>Use appropriate personal protective equipment.</li>
-</ul>
-
-</div>
-
-
-<div class="guide-card">
-
-<h3>During the project</h3>
-
-<ul>
-<li>Do not use equipment outside its intended purpose.</li>
-<li>Keep unnecessary people away from the working area.</li>
-<li>Follow appropriate electrical and operating precautions.</li>
-<li>Stop using equipment if something appears unsafe or faulty.</li>
-<li>Ask about the correct equipment if you are unsure.</li>
-</ul>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- =========================
-     FAQ
-========================= -->
-
-<section class="section section-light" id="faq">
-
-<div class="container">
-
-<div class="section-title">
-
-<div class="eyebrow">Frequently Asked Questions</div>
-
-<h2>Common questions about equipment rental</h2>
-
-<p>
-    Here are answers to some common questions customers may have
-    before contacting WIKI Hardware.
-</p>
-
-</div>
-
-
-<div class="faq">
-
-<div class="faq-item">
-
-<button class="faq-question">
-    How do I check if a tool is available?
-    <span>+</span>
-</button>
-
-<div class="faq-answer">
-    Availability can change depending on current rentals. The easiest
-    option is to contact WIKI Hardware directly and provide the name
-    of the equipment and the date you need it.
-</div>
-
-</div>
-
-
-<div class="faq-item">
-
-<button class="faq-question">
-    Are the prices shown on the website current?
-    <span>+</span>
-</button>
-
-<div class="faq-answer">
-    The website displays the listed rental rates for the equipment.
-    Please confirm the current price, rental period and availability
-    with WIKI Hardware before making arrangements.
-</div>
-
-</div>
-
-
-<div class="faq-item">
-
-<button class="faq-question">
-    Can I ask which tool is suitable for my project?
-    <span>+</span>
-</button>
-
-<div class="faq-answer">
-    Yes. If you are unsure which equipment may be appropriate,
-    describe the task, material and type of work you are planning.
-    WIKI Hardware can then discuss the available equipment with you.
-</div>
-
-</div>
-
-
-<div class="faq-item">
-
-<button class="faq-question">
-    Do I need to buy the equipment?
-    <span>+</span>
-</button>
-
-<div class="faq-answer">
-    No. WIKI Hardware is an equipment rental service. Customers
-    contact the business to arrange use of available equipment for
-    the agreed rental period.
-</div>
-
-</div>
-
-
-<div class="faq-item">
-
-<button class="faq-question">
-    Can I contact WIKI Hardware through WhatsApp?
-    <span>+</span>
-</button>
-
-<div class="faq-answer">
-    Yes. WhatsApp is available for rental enquiries and equipment
-    availability questions.
-</div>
-
-</div>
-
-
-<div class="faq-item">
-
-<button class="faq-question">
-    Where is WIKI Hardware located?
-    <span>+</span>
-</button>
-
-<div class="faq-answer">
-    WIKI Hardware is located at No. 847/4/A, Dodamgahena Road,
-    Gothatuwa New Town, Sri Lanka.
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- =========================
-     ABOUT
-========================= -->
-
-<section class="section" id="about">
-
-<div class="container">
-
-<div class="about-grid">
-
-<div class="about-text">
-
-<h2>
-    About WIKI Hardware
-</h2>
-
-<p>
-    WIKI Hardware is a local equipment rental business providing
-    access to a selection of tools and construction equipment for
-    practical projects.
-</p>
-
-<p>
-    The catalogue has been organised to help customers identify
-    equipment according to the type of work they are planning.
-    Instead of searching through a general hardware catalogue,
-    visitors can compare individual rental options and contact the
-    business directly about the equipment they need.
-</p>
-
-<p>
-    Our website is designed as an information and enquiry point.
-    Equipment availability can change as tools are rented and
-    returned, so customers should confirm availability and rental
-    details before travelling or beginning their project.
-</p>
-
-</div>
-
-
-<div class="about-points">
-
-<div class="about-point">
-
-<strong>Equipment variety</strong>
-
-<span>
-A selection of drilling, cutting, demolition, cleaning,
-construction and workshop equipment.
-</span>
-
-</div>
-
-
-<div class="about-point">
-
-<strong>Local rental service</strong>
-
-<span>
-Serving customers looking for practical equipment rental
-options in Sri Lanka.
-</span>
-
-</div>
-
-
-<div class="about-point">
-
-<strong>Direct enquiries</strong>
-
-<span>
-Customers can contact WIKI Hardware directly about availability
-and rental arrangements.
-</span>
-
-</div>
-
-
-<div class="about-point">
-
-<strong>Clear information</strong>
-
-<span>
-Equipment listings include descriptions to help customers
-understand the general purpose of each tool.
-</span>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- =========================
-     CONTACT
-========================= -->
-
-<section class="section contact-section" id="contact">
-
-<div class="container">
-
-<div class="contact-grid">
-
-<div>
-
-<h2>
-    Need a tool for your next project?
-</h2>
-
-<p>
-    Tell us what equipment you are looking for and what type of
-    work you are planning. We can discuss availability and the
-    rental arrangement directly with you.
-</p>
-
-<a
-href="https://wa.me/94701079446"
-target="_blank"
-rel="noopener"
-class="whatsapp-button">
-
-Contact on WhatsApp
-
-</a>
-
-</div>
-
-
-<div class="contact-card">
-
-<div class="contact-row">
-
-<strong>Business</strong>
-
-WIKI Hardware
-
-</div>
-
-
-<div class="contact-row">
-
-<strong>Phone</strong>
-
-<a href="tel:+94701079446">
-070 107 9446
-</a>
-
-</div>
-
-
-<div class="contact-row">
-
-<strong>WhatsApp</strong>
-
-<a
-href="https://wa.me/94701079446"
-target="_blank"
-rel="noopener">
-
-Chat with WIKI Hardware
-
-</a>
-
-</div>
-
-
-<div class="contact-row">
-
-<strong>Location</strong>
-
-No. 847/4/A, Dodamgahena Road,
-Gothatuwa New Town, Sri Lanka
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- =========================
-     FOOTER
-========================= -->
 
 <footer>
-
-<div class="container">
-
-<div class="footer-grid">
-
-<div>
-
-<h3>WIKI Hardware</h3>
-
-<p>
-Power tools, construction equipment and practical equipment
-rental information for customers in Sri Lanka.
-</p>
-
-</div>
-
-
-<div>
-
-<h3>Explore</h3>
-
-<div class="footer-links">
-
-<a href="#equipment">Equipment</a>
-<a href="#how-it-works">How It Works</a>
-<a href="#guides">Equipment Guides</a>
-<a href="#faq">Frequently Asked Questions</a>
-<a href="#about">About WIKI Hardware</a>
-
-</div>
-
-</div>
-
-
-<div>
-
-<h3>Information</h3>
-
-<div class="footer-links">
-
-<a href="#" onclick="openModal('privacy');return false;">
-Privacy Policy
-</a>
-
-<a href="#" onclick="openModal('terms');return false;">
-Terms & Conditions
-</a>
-
-<a href="#contact">
-Contact
-</a>
-
-</div>
-
-</div>
-
-</div>
-
-
-<div class="footer-bottom">
-
-© 2026 WIKI Hardware. All rights reserved.
-
-</div>
-
-</div>
-
+    <strong>WIKI HARDWARE</strong>
+    <br>
+    Tool & Equipment Rental
+    <br>
+    සඳහන් මිල ගණන් සහ උපකරණ ලබාගැනීමේ හැකියාව තහවුරු කරගැනීමට අප අමතන්න.
 </footer>
-
-
-<!-- =========================
-     WHATSAPP FLOAT
-========================= -->
-
-<a
-class="whatsapp-float"
-href="https://wa.me/94701079446"
-target="_blank"
-rel="noopener"
-aria-label="Contact WIKI Hardware on WhatsApp">
-
-<img
-src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
-alt="WhatsApp">
-
-</a>
-
-
-<!-- =========================
-     TOOL DETAIL MODAL
-========================= -->
-
-<div class="modal" id="toolModal">
-
-<div class="modal-box">
-
-<button class="modal-close" onclick="closeModal('toolModal')">
-×
-</button>
-
-<div id="toolContent"></div>
-
-</div>
-
-</div>
-
-
-<!-- =========================
-     PRIVACY POLICY
-========================= -->
-
-<div class="modal" id="privacy">
-
-<div class="modal-box">
-
-<button class="modal-close" onclick="closeModal('privacy')">
-×
-</button>
-
-<h2>Privacy Policy</h2>
-
-<p>
-WIKI Hardware respects the privacy of visitors who use this website.
-This policy explains the general types of information that may be
-collected when you visit the website or contact the business.
-</p>
-
-<h3>Information you provide</h3>
-
-<p>
-If you contact WIKI Hardware by telephone or WhatsApp, you may
-provide information such as your name, phone number, project details
-or rental enquiry. This information is used to respond to your
-request and communicate with you about equipment rental.
-</p>
-
-<h3>Website information</h3>
-
-<p>
-Like many websites, this website may receive technical information
-associated with normal website access, such as browser type,
-device information, approximate location information and pages
-visited. This information can help understand website performance
-and improve the visitor experience.
-</p>
-
-<h3>Cookies and advertising</h3>
-
-<p>
-This website may use cookies and similar technologies. Google and
-other advertising or technology providers may use cookies or similar
-technologies in connection with advertising and measurement.
-Where Google advertising services are used, Google may use
-information associated with a visitor's interaction with websites
-and advertisements in accordance with its applicable policies.
-</p>
-
-<h3>Third-party services</h3>
-
-<p>
-The website may link to or use third-party services such as
-WhatsApp, Google services, hosting providers and external image
-resources. Those services operate under their own privacy policies
-and terms.
-</p>
-
-<h3>Contact</h3>
-
-<p>
-For questions regarding this privacy policy or information submitted
-to WIKI Hardware, please contact the business using the contact
-details provided on this website.
-</p>
-
-<p>
-This privacy policy provides general information and may be updated
-when the website or business practices change.
-</p>
-
-</div>
-
-</div>
-
-
-<!-- =========================
-     TERMS
-========================= -->
-
-<div class="modal" id="terms">
-
-<div class="modal-box">
-
-<button class="modal-close" onclick="closeModal('terms')">
-×
-</button>
-
-<h2>Terms & Conditions</h2>
-
-<p>
-By using the WIKI Hardware website, you agree to use the website
-responsibly and understand that the website provides equipment
-information and rental enquiry facilities.
-</p>
-
-<h3>Equipment information</h3>
-
-<p>
-Equipment descriptions are provided to help visitors understand the
-general purpose of each item. Customers should confirm equipment
-specifications, suitability, availability and rental conditions
-directly with WIKI Hardware before arranging a rental.
-</p>
-
-<h3>Prices</h3>
-
-<p>
-Prices displayed on the website represent the listed rental rates.
-Prices, availability and rental arrangements may change. The final
-rental price and conditions should be confirmed with WIKI Hardware
-before an agreement is made.
-</p>
-
-<h3>Availability</h3>
-
-<p>
-Listing an item on the website does not guarantee that the equipment
-will be available at a particular time. Equipment may be unavailable
-because it has already been rented, is undergoing maintenance or for
-other operational reasons.
-</p>
-
-<h3>Equipment use</h3>
-
-<p>
-Customers are responsible for using rented equipment appropriately
-and following relevant operating instructions and safety requirements.
-Equipment should not be used for a purpose for which it is not
-designed.
-</p>
-
-<h3>Website content</h3>
-
-<p>
-WIKI Hardware aims to keep website information useful and current,
-but information may occasionally become outdated. Visitors should
-confirm important rental details directly with the business.
-</p>
-
-<h3>External links</h3>
-
-<p>
-This website may contain links to third-party websites and services.
-WIKI Hardware is not responsible for the content, availability or
-privacy practices of external websites.
-</p>
-
-<h3>Changes</h3>
-
-<p>
-These terms may be updated when necessary to reflect changes to the
-website, equipment rental arrangements or business practices.
-</p>
-
-</div>
-
-</div>
-
-
-<script>
-
-/* =========================
-   EQUIPMENT DATA
-========================= */
-
-const tools = [
-
-{
-name:"Grass Cutter",
-price:"Rs. 1,000",
-image:"https://csagrolk.com/wp-content/uploads/2026/03/CG260.png",
-description:"A grass-cutting machine suitable for maintaining overgrown grass and vegetation around suitable residential and outdoor areas.",
-uses:[
-"Grass and vegetation maintenance",
-"Garden and outdoor area cleanup",
-"Property maintenance"
-]
-},
-
-{
-name:"Demolition Hammer - Heavy",
-price:"Rs. 2,500",
-image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQttARvV08zdBEaE8dU4EVEpot6-vuTn_UnCRw2TShTXeHzTtteRoDv6So&s=10",
-description:"A heavier demolition hammer intended for demanding breaking and demolition applications.",
-uses:[
-"Breaking suitable masonry",
-"Renovation work",
-"Heavy demolition applications"
-]
-},
-
-{
-name:"Demolition Hammer (1900W)",
-price:"Rs. 1,800",
-image:"https://img.drz.lazcdn.com/g/kf/S07e82da952194dee8a7fa36aa34959e4p.jpg_720x720q80.jpg",
-description:"A high-power demolition hammer for suitable breaking and removal tasks during construction and renovation projects.",
-uses:[
-"Breaking hard materials",
-"Renovation work",
-"Controlled demolition"
-]
-},
-
-{
-name:"Hammer With Drill",
-price:"Rs. 1,200",
-image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrTxs5rvYVA0OhJGpyDmAKPynyhtsFWsolZ0w56S2wdw&s=10",
-description:"A hammer drill designed for drilling applications where an impact function is useful.",
-uses:[
-"Masonry drilling",
-"Construction work",
-"General drilling applications"
-]
-},
-
-{
-name:"Rotary Hammer",
-price:"Rs. 1,000",
-image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1nRzpL1Feer-qxe2JUEBRko4js8si2amxIO-eIsItZ5slR2wovhvglpIq&s=10",
-description:"A rotary hammer suitable for drilling and impact applications that require more power than a standard drill.",
-uses:[
-"Masonry drilling",
-"Construction projects",
-"Renovation work"
-]
-},
-
-{
-name:"Rotary Hammer (600W)",
-price:"Rs. 700",
-image:"https://hilka.co.uk/media/catalog/product/cache/bfbc3bbd9deeddc29dc2a84637868c21/P/T/PTID600-main-fd3274.jpg",
-description:"A more compact rotary hammer option for suitable drilling and lighter masonry applications.",
-uses:[
-"Light masonry drilling",
-"Renovation work",
-"General construction tasks"
-]
-},
-
-{
-name:"Drill",
-price:"Rs. 250",
-image:"https://cdn.hswstatic.com/gif/power-drill-1.jpg",
-description:"A general-purpose power drill suitable for a range of everyday drilling and maintenance tasks.",
-uses:[
-"General drilling",
-"Assembly work",
-"Maintenance tasks"
-]
-},
-
-{
-name:"Circular Saw",
-price:"Rs. 700",
-image:"https://tpmart.lk/wp-content/uploads/2023/11/MEN-Circular-Saw-1300W.png",
-description:"A circular saw intended for suitable straight cutting applications in appropriate materials.",
-uses:[
-"Straight cuts",
-"Woodworking",
-"Sheet material cutting"
-]
-},
-
-{
-name:"Jigsaw",
-price:"Rs. 500",
-image:"https://m.media-amazon.com/images/I/51bnDXEanbL._AC_SL1000_.jpg",
-description:"A jigsaw suited to controlled curved, shaped and detailed cutting work in appropriate materials.",
-uses:[
-"Curved cuts",
-"Detailed cutting",
-"Woodworking"
-]
-},
-
-{
-name:"Multi-Purpose Mixer 1",
-price:"Rs. 500",
-image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhmjwe4RGAMFkQOXk1rHxfhHEK9pgdeEfgBn9Sjve7AFYrQkYNSrVQGrs3&s=10",
-description:"A powered mixer suitable for appropriate construction and finishing material preparation.",
-uses:[
-"Material mixing",
-"Renovation work",
-"Construction preparation"
-]
-},
-
-{
-name:"Multi-Purpose Mixer 2",
-price:"Rs. 400",
-image:"https://static-01.daraz.lk/p/5240b9038946e67b0da4a03ab88cac55.jpg",
-description:"A second mixer option for suitable preparation and mixing applications.",
-uses:[
-"Mixing",
-"Construction preparation",
-"Renovation projects"
-]
-},
-
-{
-name:"Vacuum Cleaner",
-price:"Rs. 800",
-image:"https://static-01.daraz.lk/p/e388dbcf58764a67c95f94d715b30cd4.jpg",
-description:"A vacuum cleaner for suitable dust, debris and cleaning applications during maintenance or renovation.",
-uses:[
-"Dust cleanup",
-"Renovation cleanup",
-"General cleaning"
-]
-},
-
-{
-name:"Scaffolding Full Set (5.5 × 4)",
-price:"Rs. 200",
-image:"https://cdn1.npcdn.net/images/5f12c65d36f736d89499e2f1bf471beb_1700039057.webp?md5id=bd44f20ee6ac130433c642094cecd336&new_width=1000&new_height=1000&w=1715013315&from=jpeg&type=9",
-description:"A scaffolding set intended for suitable construction and maintenance applications requiring temporary elevated access.",
-uses:[
-"Construction work",
-"Building maintenance",
-"Temporary elevated access"
-]
-},
-
-{
-name:"Compressor (40L)",
-price:"Rs. 1,500",
-image:"https://millin.co.nz/cdn/shop/files/Remington-RAS254-5-2479ba22-8b05-4901-b004-9233611b52af-_5.png?v=1743633946&width=1214",
-description:"A 40-litre compressor suitable for appropriate compressed-air applications.",
-uses:[
-"Workshop applications",
-"Maintenance tasks",
-"Suitable pneumatic equipment"
-]
-},
-
-{
-name:"Tile Cutter (2ft)",
-price:"Rs. 500",
-image:"https://assets.protiler.co.uk/product-images/7520/17921-main27112025085938.png",
-description:"A tile cutter designed for suitable controlled tile-cutting work during flooring, wall and renovation projects.",
-uses:[
-"Floor tile cutting",
-"Wall tile cutting",
-"Renovation projects"
-]
-},
-
-{
-name:"Angle Grinder 4 inch",
-price:"Rs. 350",
-image:"https://img.drz.lazcdn.com/static/lk/p/c4c88dac3c4f7ab291c61496ff2ee113.jpg_720x720q80.jpg",
-description:"A compact angle grinder for appropriate grinding, cutting and surface preparation applications.",
-uses:[
-"Grinding",
-"Suitable cutting",
-"Surface preparation"
-]
-},
-
-{
-name:"Angle Grinder 4.5 inch",
-price:"Rs. 400",
-image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgvWXiVm_6SC9wsPkf60MH1JrJQqpyc7SsHN4VrS27YJvit336CRug_uI&s=10",
-description:"A 4.5-inch angle grinder suitable for appropriate metalwork, grinding and cutting tasks.",
-uses:[
-"Metalwork",
-"Grinding",
-"Suitable cutting applications"
-]
-},
-
-{
-name:"Welding Plant",
-price:"Rs. 500",
-image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1wLds4xSVw234kyyVU_DSjzwJf2qD2_WSX6llsS4UrO5o2T7mmeyEZ6E&s=10",
-description:"A welding plant for appropriate welding and metal fabrication applications.",
-uses:[
-"Metal fabrication",
-"Repair work",
-"Suitable welding applications"
-]
-},
-
-{
-name:"High-Pressure Gun",
-price:"Rs. 1,000",
-image:"https://img.drz.lazcdn.com/g/kf/S1d9ecd0e60a7441784588a7f7bcf74ce9.jpg_720x720q80.jpg",
-description:"A high-pressure cleaning tool for appropriate outdoor surfaces and cleaning applications.",
-uses:[
-"Outdoor cleaning",
-"Surface cleaning",
-"Maintenance work"
-]
-},
-
-{
-name:"Ladder (10ft)",
-price:"Rs. 500",
-image:"https://surplus.lk/wp-content/uploads/2021/02/51_47.jpg",
-description:"A 10-foot ladder for suitable maintenance, building and access tasks.",
-uses:[
-"Maintenance",
-"Building work",
-"Suitable elevated access"
-]
-},
-
-{
-name:"Drywall Sander",
-price:"Rs. 700",
-image:"https://lk-live-21.slatic.net/kf/Sb341bc4e354d4d3f835bd6ac8dd70145U.jpg",
-description:"A drywall sander intended for preparing suitable drywall and plaster surfaces before finishing.",
-uses:[
-"Drywall preparation",
-"Plaster surface preparation",
-"Renovation finishing"
-]
-}
-
-];
-
-
-/* =========================
-   TOOL MODAL
-========================= */
-
-function openTool(index){
-
-const tool = tools[index];
-
-let usesHTML = "";
-
-tool.uses.forEach(use=>{
-    usesHTML += `<li>${use}</li>`;
-});
-
-document.getElementById("toolContent").innerHTML = `
-
-<div class="detail-image">
-
-<img src="${tool.image}" alt="${tool.name}">
-
-</div>
-
-<h2>${tool.name}</h2>
-
-<div class="detail-price">
-${tool.price}
-</div>
-
-<p>
-${tool.description}
-</p>
-
-<h3>Common applications</h3>
-
-<ul>
-${usesHTML}
-</ul>
-
-<p style="margin-top:20px;">
-Need this equipment for your project? Contact WIKI Hardware
-to confirm availability and rental details.
-</p>
-
-<a
-href="https://wa.me/94701079446?text=${encodeURIComponent("Hi WIKI Hardware, I would like to ask about renting the " + tool.name + ".")}"
-target="_blank"
-rel="noopener"
-class="whatsapp-button">
-
-Ask About This Equipment
-
-</a>
-
-`;
-
-document.getElementById("toolModal").classList.add("active");
-
-document.body.style.overflow="hidden";
-
-}
-
-
-/* =========================
-   MODALS
-========================= */
-
-function openModal(id){
-
-document.getElementById(id).classList.add("active");
-
-document.body.style.overflow="hidden";
-
-}
-
-function closeModal(id){
-
-document.getElementById(id).classList.remove("active");
-
-document.body.style.overflow="";
-
-}
-
-
-/* =========================
-   CLOSE MODAL OUTSIDE
-========================= */
-
-document.querySelectorAll(".modal").forEach(modal=>{
-
-modal.addEventListener("click",function(e){
-
-if(e.target === modal){
-
-modal.classList.remove("active");
-
-document.body.style.overflow="";
-
-}
-
-});
-
-});
-
-
-/* =========================
-   ESCAPE KEY
-========================= */
-
-document.addEventListener("keydown",function(e){
-
-if(e.key === "Escape"){
-
-document.querySelectorAll(".modal").forEach(modal=>{
-
-modal.classList.remove("active");
-
-});
-
-document.body.style.overflow="";
-
-}
-
-});
-
-
-/* =========================
-   FAQ
-========================= */
-
-document.querySelectorAll(".faq-question").forEach(button=>{
-
-button.addEventListener("click",function(){
-
-const item = this.parentElement;
-
-item.classList.toggle("active");
-
-const symbol = this.querySelector("span");
-
-symbol.textContent = item.classList.contains("active") ? "−" : "+";
-
-});
-
-});
-
-
-/* =========================
-   EQUIPMENT SEARCH
-========================= */
-
-const searchInput = document.getElementById("equipmentSearch");
-
-const cards = document.querySelectorAll(".equipment-card");
-
-const count = document.getElementById("equipmentCount");
-
-searchInput.addEventListener("input",function(){
-
-const query = this.value.toLowerCase().trim();
-
-let visible = 0;
-
-cards.forEach(card=>{
-
-const name = card.dataset.name.toLowerCase();
-
-const content = card.textContent.toLowerCase();
-
-if(name.includes(query) || content.includes(query)){
-
-card.style.display="flex";
-
-visible++;
-
-}else{
-
-card.style.display="none";
-
-}
-
-});
-
-count.textContent =
-visible + (visible === 1 ? " equipment item" : " equipment items");
-
-});
-
-</script>
 
 </body>
 </html>
